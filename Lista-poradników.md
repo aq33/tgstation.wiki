@@ -1,5 +1,7 @@
 # Lista poradników
 Miejsce do uporządkowania poradników. Wpisujecie je w kolejności alfabetycznej, w odpowiedniej kategorii.
+## Jak zacząć?
+* [[Instalacja, tworzenie konta, dołączanie do serwera|Instalacja,-tworzenie-konta,-dołączanie-do-serwera]]
 ## Role
 * [[Organizmy Silikonowe|Organizmy-Silikonowe]]
 ## Mechaniki

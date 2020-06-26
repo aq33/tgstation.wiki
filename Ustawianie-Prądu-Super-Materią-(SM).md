@@ -22,5 +22,5 @@ Po ustawieniu SM i SMES powinniśmy przejście się po maintaince stacji i napra
 ## Podkręcanie SM
 Na Pubby station SM na ustawieniach jak powyżej daje około 200 KW energii widoczne jako Avalaible w "pierwszym" SMES. Gdy chcemy na stałe zwiększyć wydajność instalacji należy wprowadzić do niej więcej gazów co można zrobić np. poprzez podłączanie naładowanych kanistrów z atmosferyki, lub zrobić to rurami.
 ## Co gdy działa laserowe nie odpalają
-## Ponowne uruchomienie ostudzonej SM
+## Ponowne uruchomienie SM po użyciu zaworu
 Należy rurami a atmosferyki doprowadzić zimny gaz

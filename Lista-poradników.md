@@ -5,3 +5,4 @@ Miejsce do uporządkowania poradników. Wpisujecie je w kolejności alfabetyczne
 ## Role
 * [[Organizmy Silikonowe|Organizmy-Silikonowe]]
 ## Mechaniki
+* [[Ustawianie Prądu Super Materią (SM)|Ustawianie Prądu Super Materią (SM)]]

@@ -1,5 +1,3 @@
-#Ustawianie Prądu Super Materią (SM)
-
 ## Zawór bezpieczeństwa
 Warto taki zrobić na wypadek sabotażu, własnych błędów, eksperymentowania z SM. Dzięki temu gdy ciśnienie w komorze SM stanie się niebezpieczne, możemy w łatwy sposób usunąć nadmiar gazów usuwając "holofirelock" dzielący je od próżni.
 W tym celu z szafki atmosferyka wyciągamy "ATMOS holofan projector" który postawia "holofirelock" nieprzepuszczający gazów. Z kolei od chemika bierzemy Thermite (Aluminium+Iron+Oxygen) jako że znacznie szybciej usuwa zbrojone ściany niż ich rozkręcanie, może się też przydać na potem synaptizina na halucynacje (Lithium+Water+Sugar) a także "engineering hardsuit".

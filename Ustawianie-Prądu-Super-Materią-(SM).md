@@ -11,7 +11,7 @@ Holofirelock usuwa się poprzez kliknięcie w nie "ATMOS holofan projector" lub 
 SM pod wpływem gorąca, ciśnienia, laserów wytwarza różne gazy, w tym plazmę i oxygen które w połączeniu tworzą pożar, a także ciśnienie jako że im cieplejszy gaz tym większą objętość on zajmuje.
 Przykręcamy wrenczem wszystkie kanistry, wszystkie pompy włanczamy na maksymalne ciśnienie.
 Włanczamy wszystkie filtry, w dwóch z nich ustawiając plasmę i oxygen do odfiltrowywania aby nie powracały do SM.
-Teraz ustawiamy kontroler powietrza podobnie jak na obrazku by wentylatory i scrubber działały z maksymalną wydajnością. Tyle że External Ventylatorów zostawiamy włączony, nie chciało mi się zmieniać obrazka.
+Teraz ustawiamy kontroler powietrza podobnie jak na obrazku by wentylatory i scrubber działały z maksymalną wydajnością. Tyle że External Ventylatorów innaczej niż na obrazku zostawiamy włączony, nie chciało mi się zmieniać obrazu.
 ![](https://media.discordapp.net/attachments/709313067422318595/722862401778614369/unknown.png?width=1068&height=559)
 Jeżeli wszystko gotowe czas obserować poprzez program "Supermatter Monitoring" który możemy uruchomić na engineering console lub pobrać na tableta.
 Jeżeli wszystko gra, gazy są chłodne, to uruchamiamy działa.

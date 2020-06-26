@@ -2,6 +2,7 @@
 Warto taki zrobić na wypadek sabotażu, własnych błędów, eksperymentowania z SM. Dzięki temu gdy ciśnienie w komorze SM stanie się niebezpieczne, możemy w łatwy sposób usunąć nadmiar gazów usuwając "holofirelock" dzielący je od próżni.
 W tym celu z szafki atmosferyka wyciągamy "ATMOS holofan projector" który postawia "holofirelock" nieprzepuszczający gazów. Z kolei od chemika bierzemy Thermite (Aluminium+Iron+Oxygen) jako że znacznie szybciej usuwa zbrojone ściany niż ich rozkręcanie, może się też przydać na potem synaptizina na halucynacje (Lithium+Water+Sugar) a także "engineering hardsuit".
 Aby thermit zadziałał rozlewamy go harm intent na ścianę w ilości 90u i podpalamy np. spawaczem, umieszczamy "holofirelock" przed ścianą aby nie szarpnęło powietrze gdy ściana zniknie. Najlepiej zrobić dwa takie przejścia jak na obrazku by nie musieć latać na około przez śluzę lub przez komorę SM.
+
 ![](https://cdn.discordapp.com/attachments/663152410918780971/726005350473662494/unknown.png)
 ![](https://media.discordapp.net/attachments/663152410918780971/726047667498647552/unknown.png)
 Holofirelock usuwa się poprzez kliknięcie w nie "ATMOS holofan projector" lub uderzając kilka razy

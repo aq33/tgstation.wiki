@@ -204,7 +204,7 @@ Zrób coś ciekawego, co nikogo nie skrzywdzi.
 
 ***
 
-##Kiedy ogarniesz już w większości sterowanie i interfejs, spróbuj prawdziwej pracy takiej jak:
+## Kiedy ogarniesz już w większości sterowanie i interfejs, spróbuj prawdziwej pracy takiej jak:
 
 - **Kucharz** _dlaczego czuje banana w mojej pizzy?_ Masz własną kuchnie i przyrządzasz potrawy dla załogi, co w tym nie brzmi super?
 

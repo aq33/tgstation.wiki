@@ -186,7 +186,7 @@ czyli jeżeli chcesz powiedzieć coś na ogólnym radiu, twoja wiadomość powin
 
 Radio nie działa i nic nie słychać? Upewnij się że masz słuchawkę na uchu! Jeżeli ją masz, a dalej nic nie słyszysz możliwie że telekomunikacja nie ma prądu, _albo gorzej_
 
-### Stacja cała? To dobrze, pora na przygodę! Możesz opuścić prom.
+### Stacja cała? To dobrze, pora na przygodę!
 
 I co ja mam teraz robić, zadajesz sobie pytanie, Jesteś asystentem! Pytaj czy ludzie potrzebują pomocy!
 

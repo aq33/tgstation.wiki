@@ -24,3 +24,7 @@ Zajmuje się zaopatrzeniem dla stacji, zwierzchnikiem jest Quartermaster/Kwaterm
 Cargo Technician / Technik dostawczy - Odpowiedzialny jest za handel stacji i rozsyłanie przesyłek.
 
 Górnik/Shaftminer - Odpowiedzialny za wydobywanie minerałów na Lavalandzie, 
+
+Engineering/Inżynieria
+Szefem jest CE
+Station Enginer/Majster - Ustawia jakże ważny prąd dla stacji, 

@@ -9,6 +9,7 @@
 * [[Botanik|Botanik]]
 * [[Organizmy Silikonowe|Organizmy-Silikonowe]]
 ## Mechaniki
+* [[Powrót do gry po śmierci|Powrót do gry po śmierci]]
 * [[Ustawianie Prądu Super Materią (SM)|Ustawianie Prądu Super Materią (SM)]]
 * [[Ustawianie Prądu Super Materią (SM) - Stacja Pubby|Ustawianie Prądu Super Materią (SM) - Stacja Pubby]]
 ## Literatura

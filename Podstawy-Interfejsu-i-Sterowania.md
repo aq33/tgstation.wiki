@@ -79,7 +79,7 @@ Pierwszą rzeczą jest włączenie hotkey mode, na samym dole ekranu jest wieelk
      
 3.2 ![](https://i.imgur.com/w9Y3uRm.png) Następnie widzimy takie małego człowieczka, jest to interfejs celowania, gdzie celujemy, w głowę, w tułów a może w nogi?
       
-3.3 ![](https://i.imgur.com/NRfYrKD.png) Intenty! Te cztery małe okienka to nasza postawa/zamiar, zależnie jaki masz ustawiony w danym momencie inaczej będziesz oddziaływać na innych oraz siebie Możemy je szybko zmieniać klawiszami od 1 do 4.
+3.3 ![](https://i.imgur.com/NRfYrKD.png) Intenty! Te cztery małe okienka to nasza postawa/zamiar, zależnie jaki masz ustawiony w danym momencie inaczej będziesz oddziaływać na innych oraz siebie. Możemy je szybko zmieniać klawiszami od 1 do 4.
      
      - HELP   - Zielony   (1) - Pomoc, jesteśmy pomocni, jeżeli poruszasz po stacji, proszę, bądź na nim
      - DISARM - Niebieski (2) - Rozbrojenie, Klikając na kogoś, przepchniemy go lub spróbujemy wytrącić mu przedmiot z ręki
@@ -92,7 +92,7 @@ Pierwszą rzeczą jest włączenie hotkey mode, na samym dole ekranu jest wieelk
 
 Opiszę je od lewej do prawej.
 
-![](https://i.imgur.com/izr8zel.png) Pierwsza ikonka jest inwentarz twoich ubrań, tuż nad nim jest slot na twój kombinezon, daje ci on dostęp do wszystkich poniżej podanych slotów, poza plecami no i oczywiście rękoma.
+![](https://i.imgur.com/izr8zel.png) Pierwszą ikonką jest inwentarz twoich ubrań, tuż nad nim jest slot na twój kombinezon, daje ci on dostęp do wszystkich poniżej podanych slotów, poza plecami no i oczywiście rękoma.
 
 
 Zamknij na tą chwilę te okienko.

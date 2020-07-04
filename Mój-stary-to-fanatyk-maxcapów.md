@@ -45,3 +45,4 @@ Potem jeszcze używał tych trollkont do prześladowania niedawnych kolegów od 
 Z tych samych trollkont udzielał się w swoich tematach i jak na przykład wrzucał zdjęcia zniszczeń spowodowanych przez maxcapy to sam sobie pisał:
 - Noooo gratuluję okazu! Widać, że doświadczony naukowiec!
 A potem się z tego cieszył i kazał oglądać mi i RD jak go chwalą na forum.
+

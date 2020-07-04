@@ -1,0 +1,1 @@
+Pewnego dnia gdy Andy się masturbował, Chudy dostał drągala. Nie mógł się już powstrzymywać! Obserwował jak Andy polerował swojego soczystego, kawaii kutasa. Podszedł do Andy'ego co go przestraszyło, przez co posikał się wszędzie na podłogę i na Chudego. Przesiąknięcie uryną Andy'ego tylko sprawiło, że Chudemu stanął jeszcze bardziej!

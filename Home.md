@@ -1,5 +1,6 @@
 * [[Zasady|Zasady]]
 * [[Discord|https://discord.com/invite/wQFUt5R]]
+* [[Zmiany|Zmiany]]
 ## Jak zacząć?
 * [[Instalacja, tworzenie konta, dołączanie do serwera|Instalacja,-tworzenie-konta,-dołączanie-do-serwera]]
 * [[Podstawy Interfejsu i Sterowania|Podstawy-Interfejsu-i-Sterowania]]

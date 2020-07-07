@@ -1,4 +1,3 @@
-## Zaawansowana botanika
 Witaj! Jesteś już pewnie dobrze zapoznany z podstawami botaniki, wychodowałeś swojego pierwszego ziemniaka i powstrzymałeś chwasty od zabicia twojego dzieła. Zastanawiasz się teraz, czemu bym chciał wykonywać taką nudną prace, jak dawanie kucharzowi roślin na jedzenie. Jeżeli nie przeszkadza ci ilość pracy, to z roślin można nawet wychodować granaty! (nie rób tego o ile nie masz żadnego powodu ani nie jesteś antagonistą). 
 
 ## Zaawansowane środki do pielęgnacji roślin, inaczej sterydy dla roślin

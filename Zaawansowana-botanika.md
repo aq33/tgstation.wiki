@@ -1,24 +1,5 @@
 Witaj! Jesteś już pewnie dobrze zapoznany z podstawami botaniki, wychodowałeś swojego pierwszego ziemniaka i powstrzymałeś chwasty od zabicia twojego dzieła. Zastanawiasz się teraz, czemu bym chciał wykonywać taką nudną prace, jak dawanie kucharzowi roślin na jedzenie. Jeżeli nie przeszkadza ci ilość pracy, to z roślin można nawet wychodować granaty! (nie rób tego o ile nie masz żadnego powodu ani nie jesteś antagonistą). 
 
-## Zaawansowane środki do pielęgnacji roślin, inaczej sterydy dla roślin
-W twoim małym miejscu pracy znajdziesz pewną maszynę- mini chemical despenser, inaczej pomniejszona wersja maszyny, na której pracują chemicy. Może ona tylko dozować mutagen, wodę i saltpetre. Ale do czego mi te środki?
-
-Saltpetra- używanie jej na roślinach leczy je i zwiększa ich potencję, czyli rozmiar i ilość zawartych w niej chemikaliów.
-
-Mutagen- inaczej niestabilny mutagen, używanie 5 unitów lub więcej na roślinie daje losowy efekt jak np. zranienie rośliny i ma szanse na zmutowanie. Mutacje roślin są bardzo ważne, gdyż mutacje roślin zawierają inne właściwości i chemikalia. Użycie jednego unitu nie mutuje rośliny, lecz losowo zmienia jej statystyki, więc możemy uratować nawet te, które mają 0 wydajności.
-
-Diethylamina- można ją zakupić w zhakowanym automacie z narzędziami botanicznymi, leczy ona roślina i daje 2 unity pożywienia dla roślin.
-
-Amoniak- tego nie dostaniemy sami, więc musimy prosić chemików, zwiększa on yield, czyli wydajność.
-
-Mamy także trzy różne nawozy, jedna roślina może używać tylko jednego a wszystkie inne nawozy zostaną przez nią zignorowane. Wszystkie nawozy dają pożywienie roślinom i są skuteczne do spowodowaniu zgaśnięcia żółtej lampki w ich futurystycznych donicach:
-
-EZ nutrient - ma on małą szansę na mutowanie rośliny gdy jest gotowa do zbioru, uwierzcie mi, szansa na mutowanie wydaje się mała, lecz zniszczyło mi to już nie raz perfekcyjne zbiory zwykłych roślin.
-
-Robust Harvest- jest według mnie najlepszy, gdyż dodaje on 30% więcej yieldu do rośliny, czyli rośliny które mają 0 yieldu nic nie dostają, lecz dobrze wypielęgnowane produkują jeszcze więcej!
-
-Left 4 Zed- tego nie używamy. Sprawia że roślina mutuje dwukrotnie, ale jej yield zostaje permanentnie ustawiony na 1.
-
 ## Statystyki i geny roślin, czyli w jaki sposób niechcący włączamy alarm pożarowy
 
 Każda roślina ma kilka statystyk. Statystyki ustalają jaka jest roślina.
@@ -101,3 +82,5 @@ Strange seedy to jedna z najważniejszych rzeczy w botanice, gdyż są to w peł
 * Zmutować konopię i założyć klub palaczy z innymi botanikami! (według kosmiczengo prawa masz pozwolenie na posiadanie narkotyków, lecz nie na rozdawanie, to samo tyczy się chemika.
 
 #Cokolwiek będziesz robić spessmenie, pamiętaj aby dobrze się przy tym bawić!
+
+Autor: @KazooClown

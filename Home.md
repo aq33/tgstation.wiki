@@ -7,7 +7,7 @@
 * [[Podstawy Interfejsu i Sterowania|Podstawy-Interfejsu-i-Sterowania]]
 ## Role
 * [[Botanik|Botanik]]
-* [[Botanik lv 2|Zaawansowana botanika]]
+* [[Zaawansowany Botanik|Zaawansowana botanika]]
 * [[Organizmy Silikonowe|Organizmy-Silikonowe]]
 ## Mechaniki
 * [[Powrót do gry po śmierci|Powrót do gry po śmierci]]

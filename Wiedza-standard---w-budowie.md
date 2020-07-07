@@ -1,3 +1,4 @@
+Sensory na ubraniach
 ## Hackowanie / włamania - oczy
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver

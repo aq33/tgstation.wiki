@@ -8,7 +8,9 @@ W przypadku nieulepszanych drzwi używamy a) Multitoola b) Wirecutters
 Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje: Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.
 Wchodząc w interakcje z tymi kolorami i opcjami drzwi będą różnie reagować, ale każde drzwi w danej rundzie dokładnie tak samo
 ## Apteczki
+Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje surowców które poprosimy od Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
 ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif)
+Można go wydrukować w autolathe po wsadzeniu w niego 
 ## Najlepsze ogólnodostępne bronie
 Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
 Włączony Welding tool ![](https://wiki.beestation13.com/w/images/9/9a/Welder.png)zadaje 15 poparzeń, skuteczne zwłaszcza przeciw rasie IPC

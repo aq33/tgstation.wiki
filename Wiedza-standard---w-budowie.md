@@ -1,5 +1,4 @@
-##Sensory
-
+## Sensory
 Każdy je ma w ubraniu - Jumpsuit, lecz nie każdy włącza. Włączone w trybie "tracking" umożliwiają obserwowanie twojej lokalizacji i stanu zdrowia na Crew Monitoring Console ![](https://tgstation13.org/wiki//images/4/44/Crewmonitoring.gif) znajdującemu się zazwyczaj w szpitalu i czasami w biurze detektywa, do kupienia także w automacie medycznym. Wszystkie tryby to:
 - Off
 - Binary Vitals - Pokaże tylko czy jesteś żywy lub martwy

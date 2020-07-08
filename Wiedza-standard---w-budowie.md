@@ -9,7 +9,7 @@ Przy zmianie stanu alarmowego wszystkim załogantom przełącza się tryb. Aby z
 
 ![](https://camo.githubusercontent.com/b5dc393b9860a155a0c68513471dc2b268d06e42/68747470733a2f2f692e696d6775722e636f6d2f697a72387a656c2e706e67)
 
-Jeśli masz dobre intencje powinno Ci zależeć na ustawieniu Suit Sensorów na maxa - Tracking Vitals, dzięki temu Personel medyczny będzie wiedział że potrzebujesz pomocy medycznej i gdzie Cię szukać. Jeśli zaś jesteś tym złym sprawę należało by rozważyć, bowiem sprytna Policja może także Cię obserwować.
+Jeśli masz dobre intencje powinno Ci zależeć na ustawieniu Suit Sensorów na maxa - Tracking Vitals. Dzięki temu Personel medyczny będzie wiedział że potrzebujesz pomocy medycznej i gdzie Cię szukać. Jeśli zaś jesteś tym złym sprawę należało by rozważyć, bowiem sprytna Policja może także Cię obserwować.
 ## Hackowanie / włamania - oczy
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver

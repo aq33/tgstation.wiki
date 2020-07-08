@@ -1,9 +1,12 @@
-Sensory na ubraniach
+##Sensory
+Każdy je ma w ubraniu - Jumpsuit, nie każdy włancza. Włączone
+![](https://camo.githubusercontent.com/b5dc393b9860a155a0c68513471dc2b268d06e42/68747470733a2f2f692e696d6775722e636f6d2f697a72387a656c2e706e67)
+
 ## Hackowanie / włamania - oczy
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver
 - Multitool lub Wirecutters
-- Insulated Gloves lub napój odpowiedniego automatu Grey Bull ![](https://tgstation13.org/wiki//images/4/42/Energy_drink.png) lub leczenie poparzeń. Budget Insulated Gloves to trap, wyrzucić te gówno.
+- Insulated Gloves lub napój z odpowiedniego automatu - Grey Bull ![](https://tgstation13.org/wiki//images/4/42/Energy_drink.png) lub leczenie poparzeń. Budget Insulated Gloves to trap, wyrzucić te gówno.
 Co byśmy nie hackowali, musimy najpierw otworzyć panel śrubokrętem. Następnie
 W przypadku nieulepszanych drzwi używamy a) Multitoola b) Wirecutters
 Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje: Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.

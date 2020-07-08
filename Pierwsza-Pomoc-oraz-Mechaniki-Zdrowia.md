@@ -14,6 +14,7 @@ Jedyne co osoba w stanie krytycznym może robić, to się czołgać, aż dojdzie
 Przy stanie krytycznym, osoba przestaje oddychać, więc zacznie dostawać obrażenia od niedotlenienia co dalej wciąga ją coraz bliżej śmierci
 
 ***
+### Typy Obrażeń
 
 W grze istnieją cztery typy obrażeń:
 
@@ -24,6 +25,14 @@ W grze istnieją cztery typy obrażeń:
 
 
 ***
+
+### Pierwsza Pomoc
+
+_ożywianie martwych oraz zaawansowane techniki znajdują się w poradniku [Napisze Niedługo]_
+Jeżeli widzisz jak ktoś leży na ziemi, przyjrzyj się bliżej klikając **shift i lewoklik**
+
+
+_**He/She isn't responding to anything around him and seems to be asleep.**_ Ktoś jest nieprzytomny blablabla napisze jutro bo zaraz tutaj zasnę
 
 
 

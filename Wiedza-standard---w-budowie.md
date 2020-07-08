@@ -1,7 +1,15 @@
 ##Sensory
-Każdy je ma w ubraniu - Jumpsuit, nie każdy włancza. Włączone
+Każdy je ma w ubraniu - Jumpsuit, lecz nie każdy włącza. Włączone w trybie "tracking" umożliwiają obserwowanie twojej lokalizacji i stanu zdrowia na Crew Monitoring Console ![](https://tgstation13.org/wiki//images/4/44/Crewmonitoring.gif) znajdującemu się zazwyczaj w szpitalu i czasami w biurze detektywa, do kupienia także w automacie medycznym. Wszystkie tryby to:
+- Off
+- Binary Vitals - Pokaże tylko czy jesteś żywy lub martwy
+- Exact Vitals - Pokaże dokładnie ile i jakich masz obrażeń
+- Tracking Vitals - To co powyżej + lokalizacja
+
+Przy zmianie stanu alarmowego wszystkim załogantom przełącza się tryb. Aby zmienić tryb należy prawym przyciskiem myszy kliknąć na ubranie i wybrać "Adjust Suit Sensor". Ubrania chyba wiecie gdzie nosicie. 
+
 ![](https://camo.githubusercontent.com/b5dc393b9860a155a0c68513471dc2b268d06e42/68747470733a2f2f692e696d6775722e636f6d2f697a72387a656c2e706e67)
 
+Jeśli masz dobre intencje powinno Ci zależeć na ustawieniu Suit Sensorów na maxa - Tracking Vitals, dzięki temu Personel medyczny będzie wiedział że potrzebujesz pomocy medycznej i gdzie Cię szukać. Jeśli zaś jesteś tym złym sprawę należało by rozważyć, bowiem sprytna Policja może także Cię obserwować.
 ## Hackowanie / włamania - oczy
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver

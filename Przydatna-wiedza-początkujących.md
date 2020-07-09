@@ -16,6 +16,8 @@ Przy zmianie stanu alarmowego wszystkim załogantom przełącza się tryb. Aby z
 
 Jeśli masz dobre intencje, powinno Ci zależeć na ustawieniu Suit Sensorów na maxa - Tracking Vitals. Dzięki temu Personel medyczny będzie wiedział że potrzebujesz pomocy medycznej i gdzie Cię szukać. Jeśli zaś jesteś tym złym sprawę należało by rozważyć, bowiem sprytna Policja może także Cię obserwować.
 ## Hackowanie
+Za włamywanie się do obszarów gdzie nie mamy zezwolenia grozi 2 minuty więzienia lub 100 punktów wydobycia surowców.
+
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver
 - Multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) lub Wirecutters
@@ -35,11 +37,11 @@ b) Wirecutters, Lepszy jest multitool i lepiej jego używajcie by załoga nie mu
 
 Zapamiętaj kabel który wyłączył zasilanie by stosować go do innych, w danej rundzie poszczególne kolory kabli działają tak samo na wszystkich urządzeniach tego samego typy.
 
-## Inne metody włamania; - W budowie
-Spawanie bez ochrony szkodzi oczom
+## Tajne przejście ![](https://wiki.beestation13.com/w/images/e/e7/False_Wall.gif)
+Aby je wykonać podchodzimy do zwykłej ściany, używamy na niej włączonej spawarki lecz.. zada to pewne obrażenia twoim oczom, z czasem jedzenie posiłków je wyleczy ale możesz też założyć welding mask ![](https://wiki.beestation13.com/w/images/7/7b/WeldingHelmet.png) przy okazji chroni przed policyjnym flashem. Następnie klikamy kluczem/wrenczem na wall girders. Teraz jeśli chcemy wejść wystarczy popchnąć/wysunąć ten wall girders, ale możemy też zrobić tajne przejście klikającym zebranym metalem na nie (nie na płytki). Tajne przejście otwieramy/zamykamy klikając na nie a wygląda jak zwykła ściana.
 
 ## Najlepsze ogólnodostępne bronie
-Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
+Należy kliknąć "Z" aby: użyć trzymanego przedmiotu/włączyć spawarkę/odbezpieczyć gaśnicę/trzymać broń w dwóch rękach np. włócznie.
 - Włączony Welding tool ![](https://wiki.beestation13.com/w/images/9/9a/Welder.png)zadaje 15 poparzeń, skuteczne zwłaszcza przeciw rasie IPC
 - Fire Extinguisher![](https://wiki.beestation13.com/w/images/0/04/Extinguisher.png) uderzenie nią zadaje 10 ran, ale przydaje się w wielu sytuacjach. Klikając na zabezpieczoną z alt-em wylewa pod siebie wodę po której przeciwnik może się poślizgnąć. Używanie jej służy za napęd rakietowy w sytuacjach bez grawitacji czy na pojazdach kołowych, przeciw slimom lasery nie pomogą, lecz gaśnica i owszem ![](https://tgstation13.org/wiki//images/f/fe/Slimeorange.png)
 - Mydło/Skórka od Banana ![](https://tgstation13.org/wiki//images/a/ac/Soaps.gif)- To że mydło jest do kupienia jako gadżet przez tajnych agentów syndykatu niech o czymś świadczy. Ludzie się po nim przewracają więc dobrą metodą jest ciągnięcie go za sobą, a jak ma się skilla można go rzucać pod nogi. Trololo
@@ -47,6 +49,10 @@ Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
 ![](https://scontent-vie1-1.xx.fbcdn.net/v/t1.0-9/40828192_232661384078382_795650177711996928_n.jpg?_nc_cat=105&_nc_sid=110474&_nc_ohc=jSEfaOHqUCQAX-UsDgy&_nc_ht=scontent-vie1-1.xx&oh=19e190107ac7143f392bcc7cb4e1d3fd&oe=5F2A0B64)
 
 Do innych, lepszych broni mają dostęp poszczególne zawody lub trzeba scraftować samemu https://tgstation13.org/wiki/Makeshift_weapons
+
+Tutaj opiszę tylko włócznie ![](https://tgstation13.org/wiki//images/4/4f/Spear.png)
+Zadaje 18 ran trzymana w obu rękach a 20 rzucana. Stosuje się ją do otwierania szafek ![](https://wiki.beestation13.com/w/images/e/ee/Medicallocker.png) a w nie trzeba długo napieprzać nim puści zamek. Niestety, tej broni nie schowamy do plecaka. Aby ją wykonać potrzebujemy wiązki kabla ![](https://tgstation13.org/wiki//images/c/c6/CableCoils.png) i rozwalić taką szybe ![](https://cdn.discordapp.com/attachments/663152410918780971/730903803896922193/unknown.png).
+Używamy "Z" na wiązce kabli i zmieniamy w Cablecuffs - jakby kajdanki. Następnie otwieramy menu craftingowe klikając w ikonkę z literą T ![](https://cdn.discordapp.com/attachments/663152410918780971/730901838060191764/unknown.png) i tworzymy :)
 
 ## Health analizer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) ;- MrDodo tworzy poradnik do zdrowia, więc ta część w Budowie
 Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub sami znajdziemy na stacji lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.

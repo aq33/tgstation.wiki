@@ -33,6 +33,8 @@ Mulitoola możemy wydrukować w ogólnodostępnym autolathe.
 
 b) Wirecutters, Lepszy jest multitool i lepiej jego używajcie by załoga nie musiała "mendować" drzwi po was na stacji.
 
+Zapamiętaj kabel który wyłączył zasilanie by stosować go do innych, w danej rundzie poszczególne kolory kabli działają tak samo na wszystkich urządzeniach tego samego typy.
+
 ## Inne metody włamania; - W budowie
 Spawanie bez ochrony szkodzi oczom
 

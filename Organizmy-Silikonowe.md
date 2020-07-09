@@ -58,3 +58,5 @@ Ludzie będą zawracać ci głowę na wielu kanałach radiowych, warto więc zna
 * Żeby szybciej otwierać, lub zamykać drzwi ludziom przed nosem, warto znać od tego skróty klawiszowe. Naciśnięcie na drzwi z shiftem otworzy lub zamknie je, z controlem - podniesie lub opuści bolt'y, z altem - włączy lub wyłączy rażenie prądem.
 * Jeśli lubisz podsłuchiwać załogę możesz skorzystać z rozsianych po stacji interkomów. Po prostu zmień ich kanał radiowy na Prywatny AI i włącz mikrofon.
 * Jeśli widzisz komunikat o poważnym zagrożeniu dla stacji i twoje zasady pozwalają ci ostrzec załogę to możesz to zrobić skutecznie wchodząc w panel AI Commands, a następnie Transciver Settings. Po zaznaczeniu opcji "High Volume" wszystko co będziesz mówić przez radio będzie o wiele większe i trudniejsze do przegapienia.
+
+Autor poradnika: @Łajter

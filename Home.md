@@ -5,6 +5,7 @@
 ## Jak zacząć?
 * [[Instalacja, tworzenie konta, dołączanie do serwera|Instalacja,-tworzenie-konta,-dołączanie-do-serwera]]
 * [[Podstawy Interfejsu i Sterowania|Podstawy-Interfejsu-i-Sterowania]]
+* [[Przydatna wiedza początkujących|Przydatna wiedza początkujących]]
 ## Role
 * [[Botanik|Botanik]]
 * [[Zaawansowany Botanik|Zaawansowana botanika]]

@@ -22,6 +22,7 @@ Za włamywanie się do obszarów gdzie nie mamy zezwolenia grozi 2 minuty więzi
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver
 - Multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) lub Wirecutters
+- Łom
 - Szczęście lub Insulated Gloves lub napój z odpowiedniego automatu - Grey Bull ![](https://tgstation13.org/wiki//images/4/42/Energy_drink.png) lub leczenie poparzeń. Budget Insulated Gloves to trap, wyrzucić te gówno.
 
 Co byśmy nie hackowali, musimy najpierw otworzyć panel śrubokrętem. Następnie
@@ -29,7 +30,7 @@ W przypadku nieulepszanych drzwi używamy a) Multitoola ![](https://wiki.beestat
 Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje:
 
 Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.
-Po kolei wchodzimy z kolejnymi kabelkami w interakcję obserwując czy pozycja od zasilania drzwi: "The test light is" przeskakuje w off i wsłuchujemy się w dźwięk boltowania drzwi. Zaboltowane drzwi nawet bez prądu trzymają drzwi otwarte/zamknięte. W przypadku 
+Po kolei wchodzimy z kolejnymi kabelkami w interakcję obserwując czy pozycja od zasilania drzwi: "The test light is" przeskakuje w off i wsłuchujemy się w dźwięk boltowania drzwi. Zaboltowane drzwi nawet bez prądu "off" trzymają drzwi otwarte lub zamknięte. W przypadku 
 
 a) Multitoola. Jeśli przed wyłączeniem zasilania drzwi natrafimy na kabel boltujący drzwi, należy jeszcze raz go "zapulsować" aby drzwi się "odbolcowały". Gdy uda nam się wyłączyć zasilanie mamy tylko chwilę aby otworzyć drzwi łomem, a ponowne zapulsowanie kabla od zasilania nic nie da przez około pół minuty. Dlatego dla szybkości operacji polecam w drugiej ręce trzymać łom, i używać klawisza "x" dla zmiany ręki.
 Mulitoola możemy wydrukować w ogólnodostępnym autolathe.

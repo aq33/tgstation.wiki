@@ -24,7 +24,7 @@ tożsamość waszej postaci (imię które inni widzą jak na was najeżdżają),
 2. z waszego ID, jeżeli wasza twarz jest zakryta, np kominiarką lub maską gazową to widać imię ID które nosicie
 3. z waszego głosu, jeżeli mówicie cos na czacie to pokaże waszą prawdziwą tożsamość (Zuko Syrhia (as Unknown) says, "Test"), traitorzy chyba mogą sobie zamówić maskę gazową która zmienia głos
 
-Autorem rozdziału Tożsamość jest @Zukonnake
+Autorem rozdziału Tożsamość jest @Zukonake
 
 ## Hackowanie
 Za włamywanie się do obszarów gdzie nie mamy zezwolenia grozi 2 minuty więzienia lub 100 punktów wydobycia surowców.

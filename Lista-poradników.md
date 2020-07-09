@@ -12,3 +12,5 @@ Miejsce do uporządkowania poradników. Wpisujecie je w kolejności alfabetyczne
 * [[Powrót do gry po śmierci|Powrót do gry po śmierci]]
 * [[Ustawianie Prądu Super Materią (SM)|Ustawianie Prądu Super Materią (SM)]]
 * [[Ustawianie Prądu Super Materią (SM) - Stacja Pubby|Ustawianie Prądu Super Materią (SM) - Stacja Pubby]]
+## Development
+* [[Podstawy Gita i wprowadzania zmian]]

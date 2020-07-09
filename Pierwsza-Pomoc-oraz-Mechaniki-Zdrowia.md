@@ -7,7 +7,7 @@ Na szybko tutaj opiszę jak działa system medyczny.
 
 Zakres zdrowia naszej postaci wynosi od 100% do -100%
 
-Przy 0% stan krytyczny, tak zwany **crit** a przy -100% następuje śmierć
+Przy 0% wpadamy się w stan krytyczny, tak zwany **crit** a przy -100% następuje śmierć
 
 Jedyne co osoba w stanie krytycznym może robić, to się czołgać, aż dojdzie do stanu mniej więcej -50%, gdzie nie może już nic robić, poza oczekiwaniem na ratunek, lub śmierć
 

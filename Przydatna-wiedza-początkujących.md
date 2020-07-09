@@ -52,8 +52,8 @@ Należy kliknąć "Z" aby: użyć trzymanego przedmiotu/włączyć spawarkę/odb
 Do innych, lepszych broni mają dostęp poszczególne zawody lub trzeba scraftować samemu https://tgstation13.org/wiki/Makeshift_weapons
 
 Tutaj opiszę tylko włócznie ![](https://tgstation13.org/wiki//images/4/4f/Spear.png)
-Zadaje 18 ran trzymana w obu rękach a 20 rzucana. Stosuje się ją do otwierania szafek ![](https://wiki.beestation13.com/w/images/e/ee/Medicallocker.png), trzeba w nie długo napieprzać nim puści zamek. Niestety, tej broni nie schowamy do plecaka. Aby ją wykonać potrzebujemy wiązki kabla ![](https://tgstation13.org/wiki//images/c/c6/CableCoils.png) i rozwalić taką szybę ![](https://cdn.discordapp.com/attachments/663152410918780971/730914319495069706/unknown.png).
-Używamy "Z" na wiązce kabli i zmieniamy w Cablecuffs - jakby kajdanki. Następnie otwieramy menu craftingowe klikając w ikonkę z literą T i tworzymy :)
+Zadaje 18 ran trzymana w obu rękach a 20 rzucana. Stosuje się ją do otwierania szafek ![](https://wiki.beestation13.com/w/images/e/ee/Medicallocker.png), trzeba w nie długo napieprzać nim puści zamek. Niestety, tej broni nie schowamy do plecaka. Aby ją wykonać potrzebujemy wiązki kabla ![](https://tgstation13.org/wiki//images/c/c6/CableCoils.png) i rozwalić taką szybę do cna ![](https://cdn.discordapp.com/attachments/663152410918780971/730914319495069706/unknown.png).
+Używamy "Z" na wiązce kabli i zmieniamy w Cablecuffs - jakby kajdanki. Następnie mając składniki w zasięgu ręki otwieramy menu craftingowe klikając w ikonkę z literą T i tworzymy :)
 
 ![](https://cdn.discordapp.com/attachments/663152410918780971/730901838060191764/unknown.png)
 

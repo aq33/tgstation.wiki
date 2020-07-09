@@ -47,4 +47,5 @@ Do innych, lepszych broni mają dostęp poszczególne zawody lub trzeba scraftow
 Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub sami znajdziemy na stacji lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
 
 - dopisać o hackowaniu nie tylko drzwi
-Autor: @Purpurowy
+
+Autor poradnika: @Purpurowy

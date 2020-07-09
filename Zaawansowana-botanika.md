@@ -101,3 +101,5 @@ Strange seedy to jedna z najważniejszych rzeczy w botanice, gdyż są to w peł
 * Mój osobisty faworyt, czyli używając wody święconej z holymelonów, omnizyny z lifeweed, czyli mutacji konopii, oraz mieszanki trzech różnych chemikaliów na niestabilny mutagen możemy zrobić dziwny odczynnik który przywraca ludzi z martwych!
 
 Cokolwiek będziesz robić spessmenie, pamiętaj aby dobrze się przy tym bawić!
+
+Autor poradnika: @KazooClown

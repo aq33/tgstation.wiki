@@ -11,4 +11,7 @@ Po śmierci jest kilka metod na powrót do gry. Jednak musicie pamiętać aby za
 Jump przeniesie do lokacji pokaże gdzie to jest. Spawn odrodzi. Macie przy tym notkę z wytycznymi, bo każda rola ma swoje osobne zasady, które moim zdaniem można traktować umownie. No chyba, że ktoś chce jako inżynier Charlie Station zaatakować SS13. Coś takiego nie wchodzi w grę.
 
 5. **PAI Personal AI** - Po włączeniu możecie jako duch zostać pobrani do osobistego doradcy wybierając opcje "pAI setup" tak jak zielone zaznaczenie i klikając "Submit Personalities". Głównie roleplayowa i niedoceniana rola, bo prócz rozmawiania ze swoim właścicielem i przyjmowaniu formy jakiegoś śmiesznego zwierzątka ![](https://media.discordapp.net/attachments/663152410918780971/729051140645453914/unknown.png), PAI ma też trochę umiejętności co widać na poniższym screenie. Może pobierać takie programy jak monitorowanie zdrowia właściciela, hakowanie drzwi itp. Dodatkowo można go włożyć w bota (jak medibot), dzięki czemu można nim sterować i spamić "An apple a day keeps me away".
+
 ![](https://media.discordapp.net/attachments/663152410918780971/729035776477626520/unknown.png?width=703&height=560)
+
+Autorzy: @Joker i @Purpurowy

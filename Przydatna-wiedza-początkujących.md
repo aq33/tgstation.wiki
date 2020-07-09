@@ -38,7 +38,7 @@ b) Wirecutters, Lepszy jest multitool i lepiej jego używajcie by załoga nie mu
 Zapamiętaj kabel który wyłączył zasilanie by stosować go do innych, w danej rundzie poszczególne kolory kabli działają tak samo na wszystkich urządzeniach tego samego typy.
 
 ## Tajne przejście ![](https://wiki.beestation13.com/w/images/e/e7/False_Wall.gif)
-Aby je wykonać podchodzimy do zwykłej ściany, używamy na niej włączonej spawarki lecz.. zada to pewne obrażenia twoim oczom, z czasem jedzenie posiłków je wyleczy ale możesz też założyć welding mask ![](https://wiki.beestation13.com/w/images/7/7b/WeldingHelmet.png) przy okazji chroni przed policyjnym flashem. Następnie klikamy kluczem/wrenczem na wall girders. Teraz jeśli chcemy wejść wystarczy popchnąć/wysunąć ten wall girders, ale możemy też zrobić tajne przejście klikającym zebranym metalem na nie (nie na płytki). Tajne przejście otwieramy/zamykamy klikając na nie a wygląda jak zwykła ściana.
+Aby je wykonać podchodzimy do zwykłej ściany, używamy na niej włączonej spawarki lecz.. zada to pewne obrażenia twoim oczom. Z czasem jedzenie posiłków je wyleczy ale możesz też założyć welding mask ![](https://wiki.beestation13.com/w/images/7/7b/WeldingHelmet.png) przy okazji chroni przed policyjnym flashem. Następnie klikamy kluczem/wrenczem na wall girders. Teraz jeśli chcemy wejść wystarczy popchnąć/wysunąć ten wall girders, ale możemy też zrobić tajne przejście klikającym zebranym metalem na nie (nie na płytki). Tajne przejście otwieramy/zamykamy klikając na nie a wygląda jak zwykła ściana.
 
 ## Najlepsze ogólnodostępne bronie
 Należy kliknąć "Z" aby: użyć trzymanego przedmiotu/włączyć spawarkę/odbezpieczyć gaśnicę/trzymać broń w dwóch rękach np. włócznie.

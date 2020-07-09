@@ -23,8 +23,9 @@ Do hackowania potrzebujemy:
 
 Co byśmy nie hackowali, musimy najpierw otworzyć panel śrubokrętem. Następnie
 W przypadku nieulepszanych drzwi używamy a) Multitoola ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) b) Wirecutters.
-Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje: Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.
-Po kolei wchodzimy z kolejnymi kabelkami w interakcję obserwując czy pozycja od zasilania drzwi: "The test light is" przeskakuje w off i wsłuchując się w dźwięk boltowania drzwi. Bowiem zaboltowane drzwi nawet bez prądu trzymają drzwi otwarte/zamknięte. W przypadku 
+Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje:
+ Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.
+ Po kolei wchodzimy z kolejnymi kabelkami w interakcję obserwując czy pozycja od zasilania drzwi: "The test light is" przeskakuje w off i wsłuchując się w dźwięk boltowania drzwi. Bowiem zaboltowane drzwi nawet bez prądu trzymają drzwi otwarte/zamknięte. W przypadku 
 a) Multitoola, jeśli przed wyłączeniem zasilania drzwi natrafimy na kabel boltujący drzwi, należy jeszcze raz go "zapulsować" aby drzwi się "odbolcowały". Gdy uda nam się wyłączyć zasilanie mamy tylko chwilę aby otworzyć drzwi łomem, a ponowna interakcja z tym kablem nic nie da przez około pół minuty. Dlatego polecam w drugiej ręce trzymać łom, kliknąć na grę by się zmieniło aktywne okno i kliknąć "x" dla zmiany ręki.
 Mulitoola możemy wydrukować w ogólnodostępnym autolathe.
 

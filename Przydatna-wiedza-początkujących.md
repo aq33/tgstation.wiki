@@ -1,3 +1,8 @@
+Wiedza opisana w tym poradniku nie jest niezbędna, ale przydatna dla początkujących graczy. Sam spójrz na tematy rozdziałów:
+- Sensory
+- Hackowanie
+- Najlepsze ogólnodostępne bronie
+
 ## Sensory
 Każdy je ma w ubraniu - Jumpsuit, lecz nie każdy włącza. Włączone w trybie "tracking" umożliwiają obserwowanie twojej lokalizacji i stanu zdrowia na Crew Monitoring Console ![](https://tgstation13.org/wiki//images/4/44/Crewmonitoring.gif) znajdującemu się zazwyczaj w szpitalu i czasami w biurze detektywa, do kupienia także w automacie medycznym. Wszystkie tryby to:
 - Off
@@ -41,4 +46,5 @@ Do innych, lepszych broni mają dostęp poszczególne zawody lub trzeba scraftow
 ## Health analizer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) ;- MrDodo tworzy poradnik do zdrowia, więc ta część w Budowie
 Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub sami znajdziemy na stacji lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
 
+- dopisać o hackowaniu nie tylko drzwi
 Autor: @Purpurowy

@@ -25,8 +25,8 @@ Mulitoola możemy wydrukować w ogólnodostępnym autolathe.
 
 b) Wirecutters, Lepszy jest multitool i lepiej jego używajcie by załoga nie musiała "mendować" drzwi po was na stacji.
 
-## Inne metody włamania
-Spawanie szkodzi oczom
+## Inne metody włamania; - W budowie
+Spawanie bez ochrony szkodzi oczom
 
 ## Najlepsze ogólnodostępne bronie
 Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
@@ -38,5 +38,7 @@ Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
 
 Do innych, lepszych broni mają dostęp poszczególne zawody lub trzeba scraftować samemu https://tgstation13.org/wiki/Makeshift_weapons
 
-## Health analizer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif)
-Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje surowców które poprosimy od Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
+## Health analizer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) ;- MrDodo tworzy poradnik do zdrowia, więc ta część w Budowie
+Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub sami znajdziemy na stacji lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
+
+Autor: @Purpurowy

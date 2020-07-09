@@ -19,4 +19,5 @@
 ## Literatura
 * [[Mój stary to fanatyk maxcapów|Mój stary to fanatyk maxcapów]]
 * [[Woody's Got Wood|Woody's Got Wood]]
+* [[Cytaty]]
 

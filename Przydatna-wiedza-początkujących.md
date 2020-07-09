@@ -57,7 +57,7 @@ Używamy "Z" na wiązce kabli i zmieniamy w Cablecuffs - jakby kajdanki. Następ
 
 ![](https://cdn.discordapp.com/attachments/663152410918780971/730901838060191764/unknown.png)
 
-## Narzędzia i Autolath ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) ;- W budowie
+## Skąd Narzędzia i Autolath ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) ;- W budowie
 Czyli po co Ci lekarz gdy sam się możesz wyleczyć. Do diagnozowania służy Health Analyzer którego można wydrukować w autolathe ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png) którego najczęściej znajdziemy w cargo, ale do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) lub sami znajdziemy na stacji lub wsadzimy płytki zerwane łomem i stłuczone żarówki - lecz to wandalizm.
 
 - dopisać o hackowaniu nie tylko drzwi

@@ -28,7 +28,7 @@ Otworzy nam się panel na którym jest lista kolorów a przy nich trzy opcje:
 Cut/Mend - do Wirecutters, Puls - Do Multitoola, Attach - Do Sygnallera.
 Po kolei wchodzimy z kolejnymi kabelkami w interakcję obserwując czy pozycja od zasilania drzwi: "The test light is" przeskakuje w off i wsłuchujemy się w dźwięk boltowania drzwi. Zaboltowane drzwi nawet bez prądu trzymają drzwi otwarte/zamknięte. W przypadku 
 
-a) Multitoola. Jeśli przed wyłączeniem zasilania drzwi natrafimy na kabel boltujący drzwi, należy jeszcze raz go "zapulsować" aby drzwi się "odbolcowały". Gdy uda nam się wyłączyć zasilanie mamy tylko chwilę aby otworzyć drzwi łomem, a ponowne zapulsowanie kabla od zasilania nic nie da przez około pół minuty. Dlatego dla szybkości operacji polecam w drugiej ręce trzymać łom, i używać "x" dla zmiany ręki.
+a) Multitoola. Jeśli przed wyłączeniem zasilania drzwi natrafimy na kabel boltujący drzwi, należy jeszcze raz go "zapulsować" aby drzwi się "odbolcowały". Gdy uda nam się wyłączyć zasilanie mamy tylko chwilę aby otworzyć drzwi łomem, a ponowne zapulsowanie kabla od zasilania nic nie da przez około pół minuty. Dlatego dla szybkości operacji polecam w drugiej ręce trzymać łom, i używać klawisza "x" dla zmiany ręki.
 Mulitoola możemy wydrukować w ogólnodostępnym autolathe.
 
 b) Wirecutters, Lepszy jest multitool i lepiej jego używajcie by załoga nie musiała "mendować" drzwi po was na stacji.

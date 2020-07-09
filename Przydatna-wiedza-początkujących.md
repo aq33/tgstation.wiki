@@ -17,16 +17,16 @@ Przy zmianie stanu alarmowego wszystkim załogantom przełącza się tryb. Aby z
 ![](https://camo.githubusercontent.com/b5dc393b9860a155a0c68513471dc2b268d06e42/68747470733a2f2f692e696d6775722e636f6d2f697a72387a656c2e706e67)
 
 Jeśli masz dobre intencje, powinno Ci zależeć na ustawieniu Suit Sensorów na maxa - Tracking Vitals. Dzięki temu Personel medyczny będzie wiedział że potrzebujesz pomocy medycznej i gdzie Cię szukać. Jeśli zaś jesteś tym złym sprawę należało by rozważyć, bowiem sprytna Policja może także Cię obserwować.
-## Hackowanie
-Za włamywanie się do obszarów gdzie nie mamy zezwolenia grozi 2 minuty więzienia lub 100 punktów wydobycia surowców.
 
-##Tożsamość
+## Tożsamość
 tożsamość waszej postaci (imię które inni widzą jak na was najeżdżają), zależy od:
 1. waszej twarzy, jeżeli wasza twarz jest odkryta to widać wasze prawdziwe imię, jeżeli z róznych powodów jest zmieniona (np wylaliście se na twarz kwas), to będziecie mieli inną tożsamość lub "Unknown"
 2. z waszego ID, jeżeli wasza twarz jest zakryta, np kominiarką lub maską gazową to widać imię ID które nosicie
 3. z waszego głosu, jeżeli mówicie cos na czacie to pokaże waszą prawdziwą tożsamość (Zuko Syrhia (as Unknown) says, "Test"), traitorzy chyba mogą sobie zamówić maskę gazową która zmienia głos
 Autorem rozdziału Tożsamość jest @Zukonnake
 
+## Hackowanie
+Za włamywanie się do obszarów gdzie nie mamy zezwolenia grozi 2 minuty więzienia lub 100 punktów wydobycia surowców.
 Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver
 - Multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) lub Wirecutters

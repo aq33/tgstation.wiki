@@ -216,25 +216,4 @@ Zrób coś ciekawego, co nikogo nie skrzywdzi.
 
 # Powodzenia spessmenie, i pamiętaj, ta gra jest trudna, a umieranie to jej część!
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-     
-
-     
-     
-
-
+Autor poradnika: @MrDodo

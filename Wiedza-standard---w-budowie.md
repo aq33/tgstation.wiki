@@ -35,12 +35,9 @@ Można go wydrukować w autolathe po wsadzeniu w niego
 
 ## Najlepsze ogólnodostępne bronie
 Należy kliknąć "Z" aby włączyć/odbezpieczyć spawarkę/gaśnicę
-
--Włączony Welding tool ![](https://wiki.beestation13.com/w/images/9/9a/Welder.png)zadaje 15 poparzeń, skuteczne zwłaszcza przeciw rasie IPC
-
--Fire Extinguisherc![](https://wiki.beestation13.com/w/images/0/04/Extinguisher.png) uderzenie nią zadaje 10 ran, ale przydaje się w wielu sytuacjach. Klikając na zabezpieczoną z alt-em wylewa pod siebie wodę po której przeciwnik może się poślizgnąć. Używanie jej służy za napęd rakietowy w sytuacjach bez grawitacji czy na pojazdach kołowych, przeciw slimom lasery nie pomogą, lecz gaśnica i owszem ![](https://tgstation13.org/wiki//images/f/fe/Slimeorange.png)
-
--Mydło/Skórka od Banana ![](https://tgstation13.org/wiki//images/a/ac/Soaps.gif)- To że mydło jest do kupienia jako gadżet przez tajnych agentów syndykatu niech o czymś świadczy. Ludzi się po nim przewracają więc dobrą metodą jest ciągnięcie go za sobą, a jak ma się skilla można go rzucać pod nogi. Trololo
+- Włączony Welding tool ![](https://wiki.beestation13.com/w/images/9/9a/Welder.png)zadaje 15 poparzeń, skuteczne zwłaszcza przeciw rasie IPC
+- Fire Extinguisherc![](https://wiki.beestation13.com/w/images/0/04/Extinguisher.png) uderzenie nią zadaje 10 ran, ale przydaje się w wielu sytuacjach. Klikając na zabezpieczoną z alt-em wylewa pod siebie wodę po której przeciwnik może się poślizgnąć. Używanie jej służy za napęd rakietowy w sytuacjach bez grawitacji czy na pojazdach kołowych, przeciw slimom lasery nie pomogą, lecz gaśnica i owszem ![](https://tgstation13.org/wiki//images/f/fe/Slimeorange.png)
+- Mydło/Skórka od Banana ![](https://tgstation13.org/wiki//images/a/ac/Soaps.gif)- To że mydło jest do kupienia jako gadżet przez tajnych agentów syndykatu niech o czymś świadczy. Ludzi się po nim przewracają więc dobrą metodą jest ciągnięcie go za sobą, a jak ma się skilla można go rzucać pod nogi. Trololo
 
 ![](https://scontent-vie1-1.xx.fbcdn.net/v/t1.0-9/40828192_232661384078382_795650177711996928_n.jpg?_nc_cat=105&_nc_sid=110474&_nc_ohc=jSEfaOHqUCQAX-UsDgy&_nc_ht=scontent-vie1-1.xx&oh=19e190107ac7143f392bcc7cb4e1d3fd&oe=5F2A0B64)
 

@@ -1,3 +1,2 @@
-* [[Zasady|Zasady]]
-* [[Lista poradników|Lista-poradników]]
+* [Zasady]
 * [Discord](https://discord.com/invite/wQFUt5R)

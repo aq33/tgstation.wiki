@@ -1,4 +1,4 @@
-Wiedza opisana w tym poradniku nie jest niezbędna, ale przydatna dla początkujących graczy. Sam spójrz na tematy rozdziałów:
+Wiedza opisana w tym poradniku nie jest niezbędna jak np. przyciśnięcie klawisza B by wstać z krzesła, ale przydatna dla początkujących graczy. Sam spójrz na tematy rozdziałów:
 - Sensory
 - Hackowanie
 - Tajne przejście

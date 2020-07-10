@@ -1,8 +1,8 @@
 Czyli jak sprawić, żebyście się w niej potencjalnie zakochali. Pierwsza część dla kompletnie zielonych (he), druga dla tych, którzy nie są na bieżąco ze zmianami w tej działce i nie wiedzą o jej nowych możliwościach.
 :Cannabis: 
 
- ![]https://wiki.beestation13.com/view/File:Hydroponics.png
- Autor tylko tego rozdziału: @KazooClown
+ ![](https://wiki.beestation13.com/view/File:Hydroponics.png)
+ 
 ## Podstawy
 Cały sprzęt jakiego potrzebuje botanik znajduje się w dwóch automatach sprzedających. Jeden jest do nasion i znajdziecie tu niemal wszystkie podstawowe nasiona jakie są w grze. Zhakowanie automatu da tych nasion nawet więcej, w tym jakże pożądaną marihuanę. A drugi ze sprzętem. Na szybko co robi każde narzędzie: łopatka kasuje rośliny, spray zabija szkodniki, grabki usuwają chwasty, siekierka jest głownie do obrony, ale można nią rąbać drewno na deski, analizer do sprawdzania statystyk roślin, nożyce to już element zaawansowany. Cała sztuka botaniki to zasadzić roślinkę i jej doglądać. Doniczki Wam mówią o statusie rośliny. Pierwsza zielona lampka to roślina gotowa do zebrania, druga - czerwona - to niski poziom życia (coś ją uszkodziło albo po prostu kończy się cykl życia),  trzecia - migająca - to info o szkodnikach lub chwastach do usunięcia, a dwie ostatnie to info o potrzebach - wody i odżywki. Woda to woda, a odżywki są w automacie. E-Z nutrient jest to mutacji, left 4 zed obniża yield ale zwiększa ilość mutacji, a Robust Harvest to standard, gdyż zwiększa wartość yield o 30%, dając nam więcej zbiorów. Więcej nasion zdobywa się przez włożenie zbioru do seed extractora. Z kolei biogenerator produkuje Wam przedmioty, po uprzednim zapłaceniu zbiorami tj. wkładacie ziemniora, dostajecie czapkę. Proste. I to tyle co trzeba wiedzieć o podstawach.
 

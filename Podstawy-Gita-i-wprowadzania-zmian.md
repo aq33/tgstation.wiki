@@ -27,7 +27,7 @@ Git działa głównie na podstawie branchów i commitów.
 - pull - pobranie zdalnych commitów na lokalny klon, w praktyce to jest to samo co fetch, a potem merge z remote do lokalnej 
 - tracking branch - branch lokalny który połączony jest z jakimś remote branchem, np domyślnie po sklonowaniu, wasz master będzie trackował origin/master (branch "master" na remote "origin")
 
-Bardzo często sam Github nie starczy, wtedy można pobrać [https://desktop.github.com/](Github Desktop) lub [https://git-scm.com/downloads](Git Bash).
+Bardzo często sam Github nie starczy, wtedy można pobrać [Github Desktop](https://desktop.github.com/) lub [Git Bash](https://git-scm.com/downloads).
 Github Desktop to ładna oprawa graficzna do Gita, zintegrowana też z Githubem.
 Git Bash to terminal z Linuxowymi komendami, przydatny do jeszcze bardziej zaawansowanej pracy z repo.
 Aby z tych programów wykonać PR, wystarczy że sklonujecie swój fork (w jednym z tych dwóch programów), naniesiecie jakiekolwiek zmiany w plikach, zcommitujecie je, i zpushujecie do remote.

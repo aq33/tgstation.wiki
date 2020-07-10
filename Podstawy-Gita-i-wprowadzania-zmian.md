@@ -18,7 +18,19 @@ Git działa głównie na podstawie branchów i commitów.
 2. na swoim forku robicie zmiany, np. tłumaczenia i commitujecie je (nie twórzcie branchów, chyba że macie zamiar zrobić wiele PR), ten krok możecie wykonać nawet w samym githubie, ma on wbudowany edytor tekstu, jedynie upewnijcie się że robicie to na swoim forku, i wykonujecie commity do mastera
 3. na naszym repo robicie nowy PR, monitorujecie, czekacie na odpowiedź, ewentualnie coś poprawiacie na swoim forku, to automatycznie zaktualizuje PR
 
-## GitHub Desktop
-do uzupełnienia
-## Git Bash
-do uzupełnienia
+## Więcej niż podstawy Gita
+- clone - "klonowanie" repo, to poprostu pobranie repozytorium na swój komputer
+- remote - zdalne repozytorium, gdy klonujecie nasze repo lub swój fork, to ma on automatycznie ustawiony remote "origin" wskazujący na źródło z Githuba, remote może nawet wskazywać na zupełnie inne repozytoria, np przy portowaniu zmian, można dodać tgstation jako osobny remote
+- merge - nanosi zmiany z jednego brancha do drugiego, tego używa pull request, w większości przypadków merge przebiega bez problemów, ale czasem jeden plik został zmieniony przez oba branche, wtedy w konfliktującym pliku pokazane są obie wersje, należy go zedytować i wybrać jedną z wersji, lub w jakiś sposób je połączyć
+- fetch - zaktualizowanie remote, czyli pobranie nowych commitów które ktoś mógł nanieść z Githuba, to aktualizuje samo remote, ale nie lokalną wersję, patrz: pull
+- push - zmerge'owanie lokalnego brancha do brancha na remote, nie powiedzie się jeżeli "zalegacie" w jakichś commitach
+- pull - pobranie zdalnych commitów na lokalny klon, w praktyce to jest to samo co fetch, a potem merge z remote do lokalnej 
+- tracking branch - branch lokalny który połączony jest z jakimś remote branchem, np domyślnie po sklonowaniu, wasz master będzie trackował origin/master (branch "master" na remote "origin")
+
+Bardzo często sam Github nie starczy, wtedy można pobrać [https://desktop.github.com/](Github Desktop) lub [https://git-scm.com/downloads](Git Bash).
+Github Desktop to ładna oprawa graficzna do Gita, zintegrowana też z Githubem.
+Git Bash to terminal z Linuxowymi komendami, przydatny do jeszcze bardziej zaawansowanej pracy z repo.
+Aby z tych programów wykonać PR, wystarczy że sklonujecie swój fork (w jednym z tych dwóch programów), naniesiecie jakiekolwiek zmiany w plikach, zcommitujecie je, i zpushujecie do remote.
+
+W Github Desktop jest to dosyć proste, więc nie będę tego tłumaczył.
+W Git Bashu trzeba do wszystkiego używać komendy `git`, jest ona bardzo rozbudowana i pozwala na o wiele więcej operacji.

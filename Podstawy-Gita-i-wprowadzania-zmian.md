@@ -25,7 +25,7 @@ Aby z tych programów wykonać PR, wystarczy że sklonujecie swój fork (w jedny
 
 W Git Bashu trzeba do wszystkiego używać komendy `git`, jest ona bardzo rozbudowana i pozwala na o wiele więcej operacji.
 
-## Bardziej zaawansowana obsługa Gita
+## Bardziej zaawansowana terminologia Gita
 - clone - "klonowanie" repo, to poprostu pobranie repozytorium na swój komputer
 - remote - zdalne repozytorium, gdy klonujecie nasze repo lub swój fork, to ma on automatycznie ustawiony remote "origin" wskazujący na źródło z Githuba, remote może nawet wskazywać na zupełnie inne repozytoria, np przy portowaniu zmian, można dodać tgstation jako osobny remote
 - merge - nanosi zmiany z jednego brancha do drugiego, tego używa pull request, w większości przypadków merge przebiega bez problemów, ale czasem jeden plik został zmieniony przez oba branche, wtedy w konfliktującym pliku pokazane są obie wersje, należy go zedytować i wybrać jedną z wersji, lub w jakiś sposób je połączyć

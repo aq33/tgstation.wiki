@@ -38,6 +38,7 @@ _**He/She isn't responding to anything around him and seems to be asleep.**_ Kto
 
 _**He/She is barely conscious.**_ Ten tekst daje znać że osoba jest w stanie krytycznym i potrzebuje pomocy medycznej
 
+Za pomocą skanera medycznego dowiesz się dokładnie jakie typy obrażeń dana osoba posiada oraz gdzie dokładnie się znajdują ![](https://camo.githubusercontent.com/702d97ee35adfdbf363708268328939fa30f4516/68747470733a2f2f746773746174696f6e31332e6f72672f77696b692f2f696d616765732f342f34332f4865616c74685f616e616c797a65722e676966)
 Nie ma skanera? Nic trudnego! Powyżej tej wiadomości powinieneś zazwyczaj zobaczyć coś w tym stylu:
 
 - _They have severe burns!_ - Mają poważne oparzenia

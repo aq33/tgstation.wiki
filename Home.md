@@ -11,7 +11,7 @@
 * [[Zaawansowany Botanik|Zaawansowana botanika]]
 * [[Organizmy Silikonowe]]
 ## Mechaniki
-[[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
+* [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
 * [[Powrót do gry po śmierci]]
 * [[Ustawianie Prądu Super Materią (SM)]]
 * [[Ustawianie Prądu Super Materią (SM) - Stacja Pubby]]

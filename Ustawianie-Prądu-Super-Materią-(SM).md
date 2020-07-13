@@ -1,3 +1,4 @@
+**Uwaga, Air Alarm należy odpalić po skonfigurowaniu pętli chłodzącej, zmiany w ciśnieniu mogą przedwcześnie włączyć SM.**
 ## Uruchamianie SM
 Najważniejsze to chłodzić SM, a jest taka potrzeba gdyż SM pod wpływem gorąca, ciśnienia, laserów wytwarza różne gazy, w tym plazmę i oxygen które w połączeniu tworzą groźny pożar. Na samym początku potrzebujemy 6 tanków plazmy z tank dispensera
 ![](https://media.discordapp.net/attachments/709313067422318595/722860841342599171/unknown.png)

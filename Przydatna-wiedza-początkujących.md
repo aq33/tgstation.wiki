@@ -51,7 +51,7 @@ Zapamiętaj kabel który wyłączył zasilanie by stosować go do innych, w dane
 ## Tajne przejście ![](https://wiki.beestation13.com/w/images/e/e7/False_Wall.gif)
 Aby je wykonać podchodzimy do zwykłej ściany, używamy na niej włączonej spawarki lecz.. zada to pewne obrażenia twoim oczom. Z czasem jedzenie posiłków je wyleczy ale możesz też założyć welding mask ![](https://wiki.beestation13.com/w/images/7/7b/WeldingHelmet.png) przy okazji chroni przed policyjnym flashem. Następnie klikamy kluczem/wrenczem na wall girders. Teraz jeśli chcemy wejść wystarczy popchnąć/wysunąć ten wall girders, ale możemy też zrobić tajne przejście klikającym zebranym metalem na nie (nie na płytki). Tajne przejście otwieramy/zamykamy klikając na nie a wygląda jak zwykła ściana.
 
-## Najlepsze ogólnodostępne bronie
+## Ogólnodostępne bronie
 Należy kliknąć "Z" aby: użyć trzymanego przedmiotu/włączyć spawarkę/odbezpieczyć gaśnicę/trzymać broń w dwóch rękach np. włócznie.
 - Włączony Welding tool ![](https://wiki.beestation13.com/w/images/9/9a/Welder.png)zadaje 15 poparzeń, skuteczne zwłaszcza przeciw rasie IPC
 - Fire Extinguisher![](https://wiki.beestation13.com/w/images/0/04/Extinguisher.png) można wyjąć stąd ![](https://cdn.discordapp.com/attachments/663152410918780971/730913855684870174/unknown.png).Uderzenie nią zadaje 10 ran, ale przydaje się w wielu sytuacjach. Klikając na zabezpieczoną z alt-em wylewa pod siebie wodę po której przeciwnik może się poślizgnąć. Używanie jej służy za napęd rakietowy w sytuacjach bez grawitacji czy na pojazdach kołowych, przeciw slimom lasery nie pomogą, lecz gaśnica i owszem ![](https://tgstation13.org/wiki//images/f/fe/Slimeorange.png)

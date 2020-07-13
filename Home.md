@@ -2,6 +2,7 @@
 * [[Discord|https://discord.com/invite/wQFUt5R]]
 * [[Zmiany|Zmiany]]
 * [[Angielska Wiki|https://wiki.beestation13.com/view/Main_Page]]
+* [[Stare, youtubowe poradniki|https://www.youtube.com/playlist?list=PL-T6mi0CKE5pwtUD5EdoyoZZ8Tl-UNsYk]]
 ## Jak zacząć?
 * [[Instalacja, tworzenie konta, dołączanie do serwera|Instalacja,-tworzenie-konta,-dołączanie-do-serwera]]
 * [[Podstawy Interfejsu i Sterowania|Podstawy-Interfejsu-i-Sterowania]]

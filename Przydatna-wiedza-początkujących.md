@@ -32,7 +32,7 @@ Do hackowania potrzebujemy:
 - Śrubokrętu-Screwdriver
 - Multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) lub Wirecutters
 - Łom
-- Szczęście lub Insulated Gloves lub napój z odpowiedniego automatu - Grey Bull ![](https://tgstation13.org/wiki//images/4/42/Energy_drink.png) lub leczenie poparzeń. Budget Insulated Gloves to trap, wyrzucić te gówno.
+- Szczęście lub Insulated Gloves lub napój z odpowiedniego automatu - Grey Bull ![](https://tgstation13.org/wiki//images/4/42/Energy_drink.png) lub leczenie poparzeń od porażenia prądem. Budget Insulated Gloves to trap, wyrzucić te gówno.
 
 Co byśmy nie hackowali, musimy najpierw otworzyć panel śrubokrętem. Następnie
 W przypadku nieulepszanych drzwi używamy a) Multitoola ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) b) Wirecutters.

@@ -9,6 +9,7 @@
 ## Role
 * [[Botanik]]
 * [[Zaawansowany Botanik|Zaawansowana botanika]]
+* [[Xenobiolog]]
 * [[Organizmy Silikonowe]]
 ## Mechaniki
 * [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]

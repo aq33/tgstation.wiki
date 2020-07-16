@@ -1,15 +1,15 @@
 Ksenobiologia, czyli dlaczego to najlepsza działka w grze.
 Insta-robustery dalej sobie zachowam dla siebie. Jak zobaczę, że ludzie podchwycą ksenobio, to się tym później podzielę. Nie będę też opisywać crossbreadów, bo tego jest za dużo najzwyczajniej. Będą to po prostu podstawy jak dobrze i efektywnie grać + co można najciekawszego zrobić dla siebie i stacji.
 
-** Miejsce pracy
+## Miejsce pracy
 Wiele osób rezygnuje albo nawet nie podchodzi do xenobio, bo zajmuje ona za dużo czasu, a to nieprawda. Wprawny ksenobiolog potrzebuje dosłownie 20-30 minut rundy maks. na osiągnięcie wszystkiego w ilościach fabrycznych. Najważniejsze i jakże banalne jest po prostu ulepszenie maszyn. W ksenobio znajduje się recykler małp i mielarka do slime'ów. Oba składają się z dwóch komponentów: binów i manipulatorów. Im wyższego tieru dacie tam te części, tym więcej będziecie produkować ekstraktów i odzyskiwać małp, a różnica jest kolosalna, bo normalnie ze slime'a macie jeden ekstrakt, a z ulepszonych maszy nawet cztery, czyli relatywnie 4x szybciej wszystko robicie. Dlatego pierwsze co trzeba zrobić jako naukowiec, to wynaleźć Industrial parts i od razu wydrukować lepsze biny i manipulatory, a w trakcie pracy wynaleźć advanced i bluespace odpowiedniki, by jeszcze bardziej przyspieszyć pracę. Niczego innego tak naprawdę nie trzeba do przygotowania, tylko ulepszyć te dwie maszyny. To dosłownie najważniejsze co trzeba zrobić w ksenobio.
 
-** Praca nad szlamami
+## Praca nad szlamami
 W skrócie: karmicie, mrozicie, mielicie i wstrzykujecie. Jeden slime potrzebuje dokładnie dwóch małp żeby się rozmnożyć, więc jeśli w klatce są 2, to potrzebujecie tam wrzucić 4 małpy. Do umieszczenia małp w klatkach służy konsola xenobio. Za jej pomocą umieszczacie małpy, przerabiacie małpy, żeby odzyskać z nich część małpich kostek, a także przenosicie slime'y. Wszystko jest podane w lewym górnym rogu i polecam zapoznać się ze skrótami klawiszowymi do tego, bo to też dwukrotnie przyspiesza i ułatwia pracę. Nie wkurza tak precyzyjne najeżdżanie zaznaczeniem na nie, bo można po prostu klikać małpy i slime'y kursorem w połączeniu ze skrótami klawiszowymi. Same małpy macie zawsze na starcie w kostkach, które wkładacie do konsoli. Następne zdobywa się w inny sposób.
 Slime zawsze ma określoną szansę na ewolucję w inny kolor i do znajomości tego podsyłam graf. Jak już się rozmnoży, to albo nowy kolor rozmnażacie dalej w inne lub te same, albo wkładacie je za pomocą konsoli do zamrażarki, gdzie umrą.
 A slime'y leczą się w cieple, a giną w zimnie. Trupy następnie przenosicie do grindera, który automatycznie je wciągnie. Uruchamiacie go ręcznie i wypluje Wam z nich ekstrakty.
 
-** Ekstrakty
+## Ekstrakty
 ![](https://cdn.discordapp.com/attachments/709313067422318595/733349627193065603/Slime_geneology2.png)
 Ekstrakty mają najczęściej trzy reakcje: z wodą, krwią i plazmą, a ich efekty zależą od koloru ekstraktu.
 :drop_of_blood: I teraz po kolei co każdy ekstrakt robi oraz co można z tym ciekawego zrobić, a niektóre dostarczają pomysłów na całe rundy. Pomijam efekty, które nie wydają mi się ciekawe, bo będzie tego za dużo, zresztą ktoś sobie to sam może odkryć.
@@ -38,7 +38,7 @@ Ekstrakty mają najczęściej trzy reakcje: z wodą, krwią i plazmą, a ich efe
 ![](https://tgstation13.org/wiki//images/a/a7/Slimered.png) Adamantytowy: Tworzy skorupy golemów. Taką skorupę można wypełnić dowolnymi dziesięcioma sztabkami/płytami jakiegoś materiału i mieć z tego osobistego sługę. Każdy golem ma swoją specjalną zdolność, więc zależy jakiej armii się oczekuje. Plazmowy golem może się na przykład na zawołanie podpalić i po jakimś czasie eksplodować. Ogólnie golemy to obok mechów jedne z najlepszych kontr na zagrożenia stacji i życia. Wiele z nich jest naprawdę potężnych
 ![](https://tgstation13.org/wiki//images/a/a7/Slimered.png) Tęczowe: Dają miksturę, która gwarantuje użytkownikowi skrzydła do latania. Może wybuchnąć losowymi ekstraktami. Może stworzyć losowego szlama. Może też stworzyć miksturę transferu umysłu, a z tym też jest bardzo dużo kreatywnych możliwości.
 
-** I to tyle?
+## I to tyle?
 NIE. To jest dosłownie podstawa. Jak ktoś się nabawi już tymi, to większość ekstraktów można mieszać z innymi i tworzyć t.zw. crossbready. Bierze się 10 ekstraktów jakiegoś koloru i karmi się nimi jakiegoś dorosłego slime'a (dominanta).
 I ich są dosłownie setki, gwarantujące tak różne efekty jak te podstawowe. Są crossbready, które dają Wam ciastka, ale są też takie, które stworzą broń zadającą każdy możliwy damage w grze. Są też wśród nich te insta-robustery, o których mówiłem. Może kiedyś zrobię listę tych najciekawszych, ale tak to polecam eksperymenty i grzebanie w liście na wiki.
 I w razie ataku slime'ów nie walczcie z nimi konwencjonalnie. Nie raz widziałem, jak ktoś w nie strzelał laserem, a to je leczy! Najlepsza taktyka to zimno i woda, czyli gaśnice na przykład.

@@ -1,7 +1,7 @@
 Czyli dlaczego to najlepsza działka w grze.
 Insta-robustery dalej sobie zachowam dla siebie. Jak zobaczę, że ludzie podchwycą ksenobio, to się tym później podzielę. Nie będę też opisywać crossbreadów, bo tego jest za dużo najzwyczajniej. Będą to po prostu podstawy jak dobrze i efektywnie grać + co można najciekawszego zrobić dla siebie i stacji.
 
-## Miejsce pracy :tools: 
+## Miejsce pracy
 Wiele osób rezygnuje albo nawet nie podchodzi do xenobio, bo zajmuje ona za dużo czasu, a to nieprawda. Wprawny ksenobiolog potrzebuje dosłownie 20-30 minut rundy maks. na osiągnięcie wszystkiego w ilościach fabrycznych. Najważniejsze i jakże banalne jest po prostu ulepszenie maszyn. W ksenobio znajduje się recykler małp i mielarka do slime'ów. Oba składają się z dwóch komponentów: binów i manipulatorów. Im wyższego tieru dacie tam te części, tym więcej będziecie produkować ekstraktów i odzyskiwać małp, a różnica jest kolosalna, bo normalnie ze slime'a macie jeden ekstrakt, a z ulepszonych maszy nawet cztery, czyli relatywnie 4x szybciej wszystko robicie. Dlatego pierwsze co trzeba zrobić jako naukowiec, to wynaleźć Industrial parts i od razu wydrukować lepsze biny i manipulatory, a w trakcie pracy wynaleźć advanced i bluespace odpowiedniki, by jeszcze bardziej przyspieszyć pracę. Niczego innego tak naprawdę nie trzeba do przygotowania, tylko ulepszyć te dwie maszyny. To dosłownie najważniejsze co trzeba zrobić w ksenobio.
 
 ## Praca nad szlamami

@@ -64,3 +64,5 @@ NIE. To jest dosłownie podstawa. Jak ktoś się nabawi już tymi, to większoś
 I ich są dosłownie setki, gwarantujące tak różne efekty jak te podstawowe. Są crossbready, które dają Wam ciastka, ale są też takie, które stworzą broń zadającą każdy możliwy damage w grze. Są też wśród nich te insta-robustery, o których mówiłem. Może kiedyś zrobię listę tych najciekawszych, ale tak to polecam eksperymenty i grzebanie w liście na wiki.
 I w razie ataku slime'ów nie walczcie z nimi konwencjonalnie. Nie raz widziałem, jak ktoś w nie strzelał laserem, a to je leczy! Najlepsza taktyka to zimno i woda, czyli gaśnice na przykład.
 ![](https://media.discordapp.net/attachments/726846244491624508/729803542814130196/Slimeoutbreak.gif)
+
+Autor poradnika: @Joker

@@ -275,7 +275,7 @@ Taki sam jak w przypadku Ripleya.
 
 4.	![](https://wiki.beestation13.com/w/images/c/c2/Odysseus.png) Odysseus
 
-Mech medyczny, który ma możliwość analizowania i tworzenia reagentów, więc możesz go zamienić w chodzący bar i strzelać do ludzi strzykawkami z wódką (niezalecane, jeśli nie chcesz być uznanym za zdrajcę przez załogę). Ma również wbudowany medyczny HUB, więc pilot może monitorować zdrowie mijanych organicznych. Jest szybki, jednak słabszy niż pozostałe modele.
+Mech medyczny, który ma możliwość analizowania i tworzenia reagentów, więc możesz go zamienić w chodzący bar i strzelać do ludzi strzykawkami z wódką (niezalecane, jeśli nie chcesz być uznanym za zdrajcę przez załogę). Ma również wbudowany medyczny HUD, więc pilot może monitorować zdrowie mijanych organicznych. Jest szybki, jednak słabszy niż pozostałe modele.
 
 4.1.	Materiały
 - stal (74000), szkło (10000)
@@ -534,7 +534,7 @@ Zdarza się, że mech zostanie zniszczony. Jeśli uda się odzyskać jego wrak, 
 
 1.	Implanty
 
-Zdarza się, że kapitan ma więcej niż 5 IQ i przychodzi do ciebie z dyskiem autentykacji nuklearnej, żeby mu wszczepić w brzuch, albo górnicy nie umierają od razu i masz materiały na inne implanty (np. medyczny HUB, o który prosi górnik, żeby wiedzieć ile życia ~~mu~~ zostało goliatowi).
+Zdarza się, że kapitan ma więcej niż 5 IQ i przychodzi do ciebie z dyskiem autentykacji nuklearnej, żeby mu wszczepić w brzuch, albo górnicy nie umierają od razu i masz materiały na inne implanty (np. medyczny HUD, o który prosi górnik, żeby wiedzieć ile życia ~~mu~~ zostało goliatowi).
 
 Implanacja podlega pod manipulację organami, więc jest to ta sama procedura co przy wyciąganiu mózgu do MMI, należy jednak zwrócić uwagę na część ciała, w którą się celuje przy operacji, bo nie wszystkie implanty idą do głowy.
 

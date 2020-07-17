@@ -12,6 +12,7 @@ W przeprowadzonej ankiecie okazało się że lud rząda większego roll playu ni
 
 ## Odpowiedzianość za dysk
 Spoczywa w kolejności Kapitan>HoP>HoS>Jakikolwiek Dowódzca>Ktokolwiek>Klaun
+
 Jeśli na stacji jest tylko jeden Commander, przysługuje mu też AA. jeśli więcej Dewódzcy powinni dogadać się między sobą lub wypowiedzieć wojnę departamentów. Bez dowódców jest anarchia ale miło by było gdyby choć raz lud wybrał pomiędzy sobą kapitana.
 
 

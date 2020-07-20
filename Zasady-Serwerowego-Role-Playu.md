@@ -13,7 +13,7 @@ W przeprowadzonej ankiecie okazało się że lud żąda większego Role playu ni
 - Nie powinno używać się słów takich jak: Based,
 
 ## Odpowiedzianość za dysk
-Spoczywa w kolejności Kapitan>HoP>HoS>Jakikolwiek Dowódzca>Ktokolwiek>Klaun
+Spoczywa w kolejności Kapitan>HoP>HoS>Jakikolwiek Dowódca>Ktokolwiek>Klaun
 
 Jeśli na stacji jest tylko jeden Commander, przysługuje mu też AA. jeśli więcej Dewódzcy powinni dogadać się między sobą lub wypowiedzieć wojnę departamentów. Bez dowódców jest anarchia ale miło by było gdyby choć raz lud wybrał pomiędzy sobą kapitana. Załoga powinna martwić 
 

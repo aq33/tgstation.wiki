@@ -31,4 +31,4 @@ Jeżeli dotarliście do tego etapu, to nadszedł wreszcie czas uruchomienia gry.
 Istnieją trzy opcje dołączenia do naszego serwera:
 1. Znaleźć serwer `Polska Aquila Station 13` na liście serwerów, a następnie kliknąć `join`.
 2. Nacisnąć przycisk `Open...` w lewym górnym rogu, a następnie w oknie, które się nam pokaże, wpisać adres serwera `aq33.pl:31337` i kliknąć `OK`.
-3. Po prostu wejść w ten link przy użyciu wyszukiwarki: [byond://aq33.pl:31337](byond://aq33.pl:31337)
+3. Po prostu wejść w ten link przy użyciu wyszukiwarki: `byond://aq33.pl:31337`

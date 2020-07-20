@@ -9,10 +9,12 @@ W przeprowadzonej ankiecie okazało się że lud rząda większego Role playu ni
 2) Wezwać ochronę, w razie potrzeby także swój departament czy wszystkich.
 3) Samemu spróbować delikwenta wyrzucić, mając na uwadze swoje życie i to, że może być niebezpieczny
 - W dobrym tonie jest się przywitać z pracownikami swojego departamentu
+- Pamiętaj o imersji. Np. postać która powie że tj. fajna runda powinna być wzięta za chorą psychicznie, chyba że się poprawi że ma na myśli grę w swoim tablecie/automacie. Podobnie ma się rzecz z nad-wykorzystywaniem znajomości mechanik gry, mówienie "zabierz dysk bo przyjdą nuke OPS" jest nonono
+- Nie powinno używać się słów takich jak: Based,
 
 ## Odpowiedzianość za dysk
 Spoczywa w kolejności Kapitan>HoP>HoS>Jakikolwiek Dowódzca>Ktokolwiek>Klaun
 
-Jeśli na stacji jest tylko jeden Commander, przysługuje mu też AA. jeśli więcej Dewódzcy powinni dogadać się między sobą lub wypowiedzieć wojnę departamentów. Bez dowódców jest anarchia ale miło by było gdyby choć raz lud wybrał pomiędzy sobą kapitana.
+Jeśli na stacji jest tylko jeden Commander, przysługuje mu też AA. jeśli więcej Dewódzcy powinni dogadać się między sobą lub wypowiedzieć wojnę departamentów. Bez dowódców jest anarchia ale miło by było gdyby choć raz lud wybrał pomiędzy sobą kapitana. Załoga powinna martwić 
 
 

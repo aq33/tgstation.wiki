@@ -1,4 +1,4 @@
-W przeprowadzonej ankiecie okazało się że lud rząda większego Role playu niż dotychczas. Wobec tego wprowadzamy zasady które będą drogowskazem jak należy grać, a przegięcie których spotka się z reakcją administracji. Poniższe zasady nie mają zastosowania gdy jest poniżej 10 osób na serwerze.
+W przeprowadzonej ankiecie okazało się że lud żąda większego Role playu niż dotychczas. Wobec tego wprowadzamy zasady które będą drogowskazem jak należy grać, a przegięcie których spotka się z reakcją administracji. Poniższe zasady nie mają zastosowania gdy jest poniżej 10 osób na serwerze.
 
 - Załogant nie powinien być groźniejszy od Antaga
 - Zakaz tzw. AA Rush. Trzeba mieć dobry powód aby kraść Spare ID

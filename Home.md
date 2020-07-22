@@ -7,6 +7,7 @@
 * [[Podstawy Interfejsu i Sterowania]]
 * [[Przydatna wiedza początkujących]]
 ## Role
+* [[Paramedyk]]
 * [[Botanik]]
 * [[Zaawansowany Botanik|Zaawansowana botanika]]
 * [[Xenobiolog]]

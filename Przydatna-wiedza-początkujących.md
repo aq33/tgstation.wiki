@@ -4,7 +4,7 @@ Wiedza opisana w tym poradniku nie jest niezbędna jak np. przyciśnięcie klawi
 - Hackowanie
 - Tajne przejście
 - Najlepsze ogólnodostępne bronie
-- PDA
+- Personal Data Assistant
 - Autolathe
 
 ## Sensory

@@ -23,7 +23,7 @@ W grze istnieją cztery typy obrażeń:
  - **OXYLOSS** Niedotlenienie
  - **TOXIN**  Toksyny
 
-Możemy się dowiedzieć ile dana osoba ma obrażeń za pomocą Health Analyzer ![](https://camo.githubusercontent.com/702d97ee35adfdbf363708268328939fa30f4516/68747470733a2f2f746773746174696f6e31332e6f72672f77696b692f2f696d616765732f342f34332f4865616c74685f616e616c797a65722e676966)
+Możemy się dowiedzieć ile dana osoba ma obrażeń za pomocą Health Analyzer ![](https://camo.githubusercontent.com/702d97ee35adfdbf363708268328939fa30f4516/68747470733a2f2f746773746174696f6e31332e6f72672f77696b692f2f696d616765732f342f34332f4865616c74685f616e616c797a65722e676966) a także jakiej jest rasy ponieważ np. IPC innaczej od ludzi leczy się spawarką i kablami.
 
 
 ***

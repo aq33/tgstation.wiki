@@ -79,6 +79,6 @@ lub sami znajdziemy na stacji ![](https://wiki.beestation13.com/w/images/1/15/Gl
 lub zerwiemy płytki łomem i powyjmujemy żarówki - lecz to wandalizm. 
 Można w nim wydrukować przydatne rzeczy jak np.: wspominany tu multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) czy Health Analyzer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) a o jego przydatności dowiecie się z kolejnego poradnika [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
 
-Na podobnej zasadzie działają również Protolathe poszczególnych departamentów ![](https://wiki.beestation13.com/w/images/c/c1/Proto.png), są to wyspecjalizowane urządzenia, każde drukujące co innego. Przed użyciem ich kliknijcie w ich panelu u góry "synchroniza..." co doda opcje wydruk o wynalezione przedmioty.
+Na podobnej zasadzie działają również Protolathe poszczególnych departamentów ![](https://wiki.beestation13.com/w/images/c/c1/Proto.png), są to wyspecjalizowane urządzenia, każde drukujące co innego. Przed użyciem ich kliknijcie w ich panelu u góry "synchroniza..." co doda opcje wydruku o wynalezione przedmioty.
 
 Autor poradnika: @Purpurowy

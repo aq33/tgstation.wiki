@@ -4,6 +4,8 @@ Wiedza opisana w tym poradniku nie jest niezbędna jak np. przyciśnięcie klawi
 - Hackowanie
 - Tajne przejście
 - Najlepsze ogólnodostępne bronie
+- PDA
+- Autolathe
 
 ## Sensory
 Każdy je ma w ubraniu - Jumpsuit, lecz nie każdy włącza. Włączone w trybie "tracking" umożliwiają obserwowanie twojej lokalizacji i stanu zdrowia na Crew Monitoring Console ![](https://tgstation13.org/wiki//images/4/44/Crewmonitoring.gif) znajdującemu się zazwyczaj w szpitalu i czasami w biurze detektywa, do kupienia także w automacie medycznym. Wszystkie tryby to:
@@ -67,11 +69,15 @@ Używamy "Z" na wiązce kabli i zmieniamy w Cablecuffs - jakby kajdanki. Następ
 
 ![](https://cdn.discordapp.com/attachments/663152410918780971/730901838060191764/unknown.png)
 
+## PDA ![](https://wiki.beestation13.com/w/images/a/aa/Normalpda.gif)
+Personal Data Assistant posiada różne programy w zależności od naszego startowego zawodu, każdy natomiast posiada latarkę i messenger pozwalający wysyłać prywatne wiadomości na inne PDA. Gdy przyjdzie jakaś wiadomość dostaniemy sygnał dźwiękowy, PDA zacznie mrygać a w chacie pojawi się wiadomość z imieniem nadawcy po kliknięciu którego możemy mu odpisać. W razie przeoczenia możemy sprawdzić wiadomości w historii. Doświadczeni gracze na początku rundy zaglądają do messengera aby sprawdzić skład załogi. PDA może trzymać w sobie ID, wyjmuje się je poprzez kliknięcie na PDA z wciśniętym altem. Ctrl wyjmuje długopis
+
 ## Autolath ![](https://tgstation13.org/wiki//images/a/ad/Autolathe.png)
 Autolathe znajdziemy w cargo czy też często przy science i jest ogólnodostępny. Jednak do wydrukowania potrzebuje metalu i szkła o które poprosimy Cargo 
 lub wyjmiemy z tego ![](https://tgstation13.org/wiki//images/6/66/Ore_redemption.gif) 
 lub sami znajdziemy na stacji ![](https://wiki.beestation13.com/w/images/1/15/Glass.png) ![](https://wiki.beestation13.com/w/images/e/e1/Metal.png) lub wsadzimy niepotrzebne narzędzia lecz mało które ma w sobie szkło 
 lub zerwiemy płytki łomem i powyjmujemy żarówki - lecz to wandalizm. 
 Można w nim wydrukować przydatne rzeczy jak np.: wspominany tu multitool ![](https://wiki.beestation13.com/w/images/f/f7/Multitool.png) czy Health Analyzer ![](https://tgstation13.org/wiki//images/4/43/Health_analyzer.gif) a o jego przydatności dowiecie się z kolejnego poradnika [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
+Na podobnej zasadzie działają również Protolathe poszczególnych departamentów ![](https://wiki.beestation13.com/w/images/c/c1/Proto.png), są to wyspecjalizowane urządzenia, każde drukujące co innego. Przed użyciem ich kliknijcie w ich panelu u góry "synchroniza..." co doda opcje wydruk o wynalezione przedmioty.
 
 Autor poradnika: @Purpurowy

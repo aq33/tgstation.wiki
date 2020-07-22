@@ -4,7 +4,7 @@ Przed przeczytaniem tego poradnika, jeśli jeszcze tego nie zrobiłeś konieczni
 [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
 Oraz rozdział "Sensory" i "PDA" w [[Przydatna wiedza początkujących]]
 
-Właściwie jeśli przeczytałeś powyższe poradniki to już możesz zacząć pracę jako paramedyk, w skrócie to co on robi to:
+Właściwie jeśli przeczytałeś powyższe poradniki to już możesz zacząć pracę jako paramedyk, w skrócie co on robi to:
 - Monitoruje załogę przez crew monitor
 - Ponagla/Opieprza ludzi by włączyli sensory na maksa
 - Ratuje/leczy z obrażeń. Wskrzeszanie i leczenie innych dolegliwości zostaw lekarzom.
@@ -12,7 +12,7 @@ Właściwie jeśli przeczytałeś powyższe poradniki to już możesz zacząć p
 Ten poradnik pomoże robić to bardziej profesjonalnie i mniej na czuja.
 ## Ekwipunek
 Na początku wyposaż się w potrzebny sprzęt do pracy który znajdziesz w szafce ![](https://tgstation13.org/wiki//images/e/ee/Medicallocker.png) i w automacie medycznym ![](https://tgstation13.org/wiki//images/4/41/NanoMed.gif). Część sprzętu dostajesz już na starcie.
-- ![](https://tgstation13.org/wiki//images/2/2b/MedGlasses.png) Health Scanners / MedicalHUD - okulary te wyświetlają przy każdym pasek zdrowia. W przypadku martwych ludzi sygnalizuje ikonką ![](https://cdn.discordapp.com/attachments/663152410918780971/735450169591595058/unknown.png) czy dusza denata jest wciąż dostępna by móc ją wskrzesić. Jeśli nie ![](https://tgstation13.org/wiki//images/4/44/Huddead.png), możemy jedynie przewieźć ciało do kostnicy ![](https://tgstation13.org/wiki//images/d/da/Morgue_tray.png)
+- ![](https://tgstation13.org/wiki//images/2/2b/MedGlasses.png) Health Scanners / MedicalHUD - okulary te wyświetlają przy każdym pasek zdrowia. W przypadku martwych ludzi sygnalizuje ikonką ![](https://cdn.discordapp.com/attachments/663152410918780971/735450169591595058/unknown.png) że dusza denata jest wciąż dostępna by móc ją wskrzesić. Jeśli nie ![](https://tgstation13.org/wiki//images/4/44/Huddead.png), możemy jedynie przewieźć ciało do kostnicy ![](https://tgstation13.org/wiki//images/d/da/Morgue_tray.png)
 - ![](https://tgstation13.org/wiki//images/1/1a/Medicalbelt.png) pasek na którym możesz nosić medyczne przedmioty by oszczędzić miejsca w plecaku.
 - ![](https://tgstation13.org/wiki//images/2/27/Health_analyzer_adv.gif) Znany Ci już Health Analyzer
 - Nitril gloves ![](https://tgstation13.org/wiki//images/b/bf/Nitrile_gloves.png) Przyśpieszają tempo podnoszenia ciała i nie zostawiają odcisków palów co ułatwia pracę detektywowi.
@@ -21,9 +21,9 @@ Na początku wyposaż się w potrzebny sprzęt do pracy który znajdziesz w szaf
 - ![](https://tgstation13.org/wiki//images/b/bf/Roller_Bed.png) Łóżko szpitalne. Nie jest to ekwipunek, leży na korytarzach. Służy do szybkiego transportu ciał na nim.
 
 Zalecane przeze mnie:
-- Epinephrine bottle ponieważ epinephrine medipen jest ograniczona ilość a często będziemy mieli do czynienia z osobami w stanie krytycznym którym najpierw to należy podać. 
-- Syringe. Szybszym sposobem niż zdejmowanie komuś hełmu i maski by napoić butelką jest użycie strzykawki. Strzykawką w trybie "draw" klikamy trzy razy na butelkę aż przeskoczy w tryb "inject" który służy do wstrzykiwania. Nie działa na osobach ubranych w tzw. Hardsuit, na nich właśnie można zaoszczędzić medipeny.
-- Charcoal Bottle lub Bottle of charcoal pills. Gdyby ktoś odniósł obrażenia od toksyn właśnie te specyfiki należy podać.
+- Epinephrine bottle. Ponieważ epinephrine medipen jest ograniczona ilość a często będziemy mieli do czynienia z osobami w stanie krytycznym którym należy podać właśnie to.
+- Syringe. Szybszym sposobem niż zdejmowanie komuś hełmu i maski by napoić butelką jest użycie strzykawki. Strzykawką w trybie "draw" klikamy trzy razy na butelkę aż przeskoczy w tryb "inject" który służy do wstrzykiwania. Nie działa na osobach ubranych w tzw. Hardsuit, na nich właśnie można użyć zaoszczędzone medipeny.
+- Charcoal Bottle lub Bottle of charcoal pills. Ten specyfik wyleczy obrażenia od toksyn.
 
 - Resztę ekwipunku który dostajesz na start jak surgical drapes, scalpel, hemostat, cautery, medical gauze - ich używanie będzie opisane w poradniku dla Doktora/lekarza. Bez nich jako paramedyk obejdzie się.
 
@@ -32,6 +32,11 @@ Zalecane przeze mnie:
 - Przypominaj załodze na radiu ogólnym by włączyli sensory na maksa z zawoalowaną groźbą, niedaj Bóg ich jakiś lizard dopadnie w tunelach. Według psychologi lepszy efekt daje wymiana z imienia i nazwiska osób które jeszcze nie włączyły sensorów, można też napisać im na PDA prywatne wiadomości. W ostateczności jak mamy czas można im to powiedzieć osobiście gdy ich wystalkujemy lub poprosić głowę departamentu by porozmawiała ze swoim pracownikiem czemu sensory są takie ważne.
 - Jeśli na monitorze widzisz że dwóm osobom jednocześnie ubywa zdrowia i możliwe jest że przebywają w tym samym pomieszczeniu powinieneś zgłosić ten fakt na ogólnym. Bardzo możliwe że wywiązała się walka pomiędzy nimi i któryś z nich jest zdrajcą. To samo tyczy się z przemieszczającym się trupem. Jeśli masz czas i widzisz że ktoś przebywa w pomieszczeniach do których nie powinien mieć dostępu możesz spróbować wyjaśnić sprawę lub zgłosić ją na policje.
 - Jak przenosić ciała: Klikając z wciśniętym ctrl na obiekt, łóżko szpitalne czy ciało zaczniemy je ciągnąć. Jednak ciągnięcie Rannego jest powolne i zadaje mu dodatkowe obrażenia dlatego są inne metody. Pociągnij ciało nad łóżko, a następnie przeciągnij myszką ciało na łóżko by je do niego zablokować, po przewiezieniu pacjenta do szpitala starczy kliknąć na łóżko by pacjent się odblokował. Metoda bez łóżka: Z pustą ręką i wciśniętym ctrl kliknij na ciało parę razy aż pojawi się komunikat że złapałeś denata agresywnie, wtedy przeciągnij ciało na siebie i odczekaj aż pasek się załaduje.
-- Przywiezione ciała dobrze jest ZABLOKOWAĆ w Lifeform Stasis Unit/Stasis Bed ![](https://tgstation13.org/wiki//images/6/67/Stasis_bed_off.png). One zatrzymują czas dla ciała, jego rozkład i reakcję chemiczne. Wobec powyższego w przypadku leczenia pacjenta chemicznymi metodami jak np. epinephrine ten pomysł nie koniecznie musi być dobry.
+- Przywiezione ciała dobrze jest ZABLOKOWAĆ w Lifeform Stasis Unit/Stasis Bed ![](https://tgstation13.org/wiki//images/6/67/Stasis_bed_off.png). One zatrzymują czas dla ciała, jego rozkład i reakcję chemiczne. Wobec powyższego w przypadku leczenia pacjenta chemicznymi metodami jak np. epinephrine ten pomysł nie zawsze musi być dobry.
+
+## Zaawansowany paramedyk - w budowie
+- Piercing Syringe
+- Formaldechyde i synthflesh/Surgical ?
+- Cryotube, cloning machine ?
 
 Autor: @Purpurowy

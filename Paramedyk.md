@@ -35,9 +35,10 @@ Zalecane przeze mnie:
 - Przywiezione ciała dobrze jest ZABLOKOWAĆ w Lifeform Stasis Unit/Stasis Bed ![](https://tgstation13.org/wiki//images/6/67/Stasis_bed_off.png). One zatrzymują czas dla ciała, jego rozkład, wykrwawianie i reakcję chemiczne - niestety te leczące również.
 - Aby zdjąć czyjeś ubranie przeciągnij go myszką na siebie, otworzy się panel w którym klikając poszczególne pozycje zdejmujesz je. Czasami jest to potrzebne by zastosować środki lecznicze czy też możesz tak przygotować doktorowi ciało leżące w stasis Bed do operacji.
 
-## Zaawansowany paramedyk - w budowie
+## Zaawansowany paramedyk
 - Piercing Syringe możesz wydrukować w medycznym protolathe gdy naukowcy go wynajdą i zsynchronizujesz maszynę, strzykawka ta przebija każdy pancerz.
-- Formaldechyde i synthflesh/Surgical ?
-- Cryotube, cloning machine ?
+- Możesz poprosić chemika o stworzenie Formaldehyde/Formaliny i wstrzykiwać ją gdy tylko dotrzesz do trupa. Działa podobnie jak Stasis Bed i może dzięki temu zaoszczędzić pracy lekarzowi np. z wymianą rozłożonego serca.
+- Szybkie leczenie zapewnia umieszczenie pacjenta w Cryotube ![](https://wiki.beestation13.com/w/images/8/8b/Cryo.gif). Oczywiście jeśli maszyna jest już ustawiona przez lekarza i zachęcam spytać go jak to robić. By użyć maszyny Kładziemy pacjenta na tą samą płytkę co cryotubka, zamykamy ją i uruchamiamy. Niech napis po prawej od "close" widnieje jako "auto", dzięki temu tubka automatycznie otworzy się gdy pacjent wyzdrowieje. Więzienie zdrowej osoby w tubce na trybie "manual" jest gorsze od śmierci i może spotkać się z karą od administracji serwera.
+- Czasami inżynierowie lub naukowcy zbudują wam fajne cacko jakim jest cloning machine ![](https://camo.githubusercontent.com/9d364fd719846d7b04fb8c7563ba3af49b3c699c/68747470733a2f2f6d656469612e646973636f72646170702e6e65742f6174746163686d656e74732f3636333135323431303931383738303937312f3732393035313838363633313634393331372f756e6b6e6f776e2e706e67) Nie mylić z DNA scaner który wygląda tak ![](https://cdn.discordapp.com/attachments/663152410918780971/735552614963347486/unknown.png). Daje trupowi nowe, żywe ciało. Ale tego niech też was nauczy doktor
 
 Autor: @Purpurowy

@@ -63,3 +63,4 @@ Ważna zasada, Suture ![](https://tgstation13.org/wiki//images/0/00/Suture.png) 
 
 Toxin Damage (brak objawów bez skanera również najczęściej oznacza toxin i oxygen damage) Użyj strzykawek Anti-Toxin, lub charcoal z zielonej apteczki![](https://tgstation13.org/wiki//images/9/94/Tmed.png)
 
+Autor: @MrDodo

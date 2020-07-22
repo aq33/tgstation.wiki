@@ -1,8 +1,8 @@
 Najtrudniejszymi zawodami są: Shaftminer, warden, security officer. Nie powinieneś grać jako sec gdy nie znasz prawa, majstrować przy rurach czy emiterach jako inżynier gdy nic o nich nie wiesz, grać jako głowa departamentu gdy się na nim nie znasz, chyba że jest mało osób na serwerze.
 
-** Asystent
-Teoretycznie 
-** Service/Usługi
+## Asystent
+Teoretycznie .. powinieneś się dopominać o robotę
+## Service/Usługi
 Zwierzchnikiem jest HoP - Head of Personel
 
 Janitor/Dozorca - Druga w kolejność najbardziej ikoniczna postać SS13. On tu tylko sprząta (takie brudy jak ty)
@@ -19,7 +19,7 @@ Bartender/Barman - Przebywanie w barze poprawia ludziom nastrój. Załoganci do 
 
 Chaplain/Ksiądz - 
 
-** Dostawy/Cargo
+## Dostawy/Cargo
 Zajmuje się zaopatrzeniem dla stacji, zwierzchnikiem jest Quartermaster/Kwatermistrz
 
 Cargo Technician / Technik dostawczy - Odpowiedzialny jest za handel stacji i rozsyłanie przesyłek.

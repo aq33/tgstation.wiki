@@ -9,52 +9,54 @@ Teoretycznie asystent jak sama nazwa wskazuje powinnien asystować innym przy ok
 Zwierzchnikiem jest HoP - Head of Personel.
 Dobry departament na rozpoczęcie przygody, łatwy i nikt tego nie odczuje jeśli jest źle wykonywany
 
-Claun/Klaun * - Najbardziej ikoniczna profesja SS13. Jego jedynym celem życia jest wkurwianie ludzi, może dlatego ochrona ich nie znosi
+- Claun/Klaun * - Najbardziej ikoniczna profesja SS13. Jego jedynym celem życia jest wkurwianie ludzi, może dlatego ochrona ich nie znosi
 
-Mime/Mim * - Przeciwieństwem Klauna jest cichy mim. Potrafi tworzyć niewidzialne rzeczy, a picie jego pustej butelki leczy go.
+- Mime/Mim * - Przeciwieństwem Klauna jest cichy mim. Potrafi tworzyć niewidzialne rzeczy, a picie jego pustej butelki leczy go.
 
-Janitor/Dozorca ** - Sprząta stacje z krwii by potem ludzie ślizgali się na mokrej podłodze. Wbrew pozorom dozorca posiada robustne wyposażenie do dyscyplinowania gagatków.
+- Janitor/Dozorca ** - Sprząta stacje z krwii by potem ludzie ślizgali się na mokrej podłodze. Wbrew pozorom dozorca posiada robustne wyposażenie do dyscyplinowania gagatków.
 
-Chaplain/Ksiądz * - Szeroki wachlarz odgrywania. Modlitwy wysyłane do boga [admina] bd chętniej wysłuchiwane. Po za tym posiada kozacką zbroje.
+- Chaplain/Ksiądz * - Szeroki wachlarz odgrywania. Modlitwy wysyłane do boga [admina] bd chętniej wysłuchiwane. Po za tym posiada kozacką zbroje.
 
-Curator/Bibliotekarz * -
+- Curator/Bibliotekarz * -
 
-Cook/Kucharz *** - Załoganci choć z głodu nie zginą, to aby go zaspokoić swoje kroki skierują do Cb. Więc lepiej by twoje jedzenie nie było trujące ;)
+- Cook/Kucharz *** - Załoganci choć z głodu nie zginą, to aby go zaspokoić swoje kroki skierują do Cb. Więc lepiej by twoje jedzenie nie było trujące ;)
 
-Bartender/Barman *** - Przebywanie w barze poprawia ludziom nastrój. Załoganci do Cb przychodzący będą oczekiwać dobrej zabawy i drinków - twojej specjalności.
+- Bartender/Barman *** - Przebywanie w barze poprawia ludziom nastrój. Załoganci do Cb przychodzący będą oczekiwać dobrej zabawy i drinków - twojej specjalności.
 
-Botanist/Botanik *** - Kosmiczni Rasta-meni. Hodujesz rośliny 
+- Botanist/Botanik *** - Kosmiczni Rasta-meni. Hodujesz rośliny 
 
 ## Dostawy/Cargo
 Zajmuje się zaopatrzeniem dla stacji, zwierzchnikiem jest Quartermaster/Kwatermistrz
 
-Cargo Technician / Technik dostawczy ** - Odpowiedzialny jest za handel stacji i rozsyłanie przesyłek.
+- Cargo Technician / Technik dostawczy ** - Odpowiedzialny jest za handel stacji i rozsyłanie przesyłek.
 
-Shaftminer/górnik ***** - Wydobywa surowce dla stacji
+- Shaftminer/górnik ***** - Wydobywa surowce dla stacji
 
 ## Medycyna
 
-Paramedyk ** - 
+- Paramedyk ** - 
 
-Chemist/Chemik *** -
+- Chemist/Chemik *** -
 
-Medyk **** -
+- Medyk **** -
 
 ## Engineering/Inżynieria
 Zwierzchnikiem jest CE - Chef Engineering.
 
-Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, 
+- Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, 
 
-Atmospheric technican **** -
+- Atmospheric technican **** -
 
 ## Science
-Naukowiec *** ?
-Robotyk *** ?
+- Naukowiec *** ?
+- Robotyk *** ?
 
 ## Security
-Deputy *** ?
-Sec officer *****
-Warden *****
-Detectiv ****
-Lawyer ***
-Brig physican ****
+- Deputy *** ?
+- Sec officer *****
+- Warden *****
+- Detectiv ****
+- Lawyer ***
+- Brig physican ****
+
+## Organizmy Siliconowe

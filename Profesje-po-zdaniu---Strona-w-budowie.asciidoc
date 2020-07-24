@@ -4,6 +4,7 @@ Gwiazdki przy zawodzie oznaczają pozioim trudności
 
 ## Asystent *
 Teoretycznie asystent jak sama nazwa wskazuje powinnien asystować innym przy okazji ucząc się nowych zawodów. W praktyce rola ta jest wybierana też przez doświadczonych graczy ponieważ asystent tak naprawdę nie ma żadnych obowiązków i nie rzuca się w oczy.
+
 ## Service/Usługi
 Zwierzchnikiem jest HoP - Head of Personel.
 Dobry departament na rozpoczęcie przygody, łatwy i nikt tego nie odczuje jeśli jest źle wykonywany

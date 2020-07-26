@@ -2,10 +2,14 @@ Najtrudniejszymi zawodami są: Shaftminer, warden, security officer. Nie powinie
 
 Gwiazdki przy zawodzie oznaczają poziom trudności:
 
--^ - nie wymaga żadnej nauki
+- ^ - nie wymaga żadnej nauki
+
 - ^^ - Łatwy
+
 - ^^^ - Łatwy ale wymaga otwartej wiki by mieć otwarte przepisy.
+
 - ^^^^ - Trudny
+
 - ^^^^^ - Trudny i wysoka śmiertelność
 
 ## Asystent ^

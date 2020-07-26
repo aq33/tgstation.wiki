@@ -6,7 +6,7 @@ Gwiazdki przy zawodzie oznaczają poziom trudności:
 ** - Łatwy
 *** - Łatwy ale wymaga otwartej wiki by mieć otwarte przepisy.
 **** - Trudny
-***** - Trudny i wysoka śmiertelność
+<*****> - Trudny i wysoka śmiertelność
 
 ## Asystent *
 Teoretycznie asystent jak sama nazwa wskazuje powinien asystować innym, przy okazji ucząc się nowych zawodów. W praktyce  ponieważ asystent nie ma żadnych obowiązków i nie rzuca się w oczy, wybierany jest też przez doświadczonych graczy. Jako asystent możesz liczyć na dodatkowy dostęp u HoP-a.

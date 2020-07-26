@@ -3,51 +3,53 @@ Najtrudniejszymi zawodami są: Shaftminer, warden, security officer. Nie powinie
 Gwiazdki przy zawodzie oznaczają pozioim trudności
 
 ## Asystent *
-Teoretycznie asystent jak sama nazwa wskazuje powinnien asystować innym przy okazji ucząc się nowych zawodów. W praktyce rola ta jest wybierana też przez doświadczonych graczy ponieważ asystent tak naprawdę nie ma żadnych obowiązków i nie rzuca się w oczy.
+Teoretycznie asystent jak sama nazwa wskazuje powinien asystować innym, przy okazji ucząc się nowych zawodów. W praktyce  ponieważ asystent nie ma żadnych obowiązków i nie rzuca się w oczy, wybierany jest też przez doświadczonych graczy. Jako asystent możesz liczyć na dodatkowy dostęp u HoP-a.
 
 ## Service/Usługi
 Zwierzchnikiem jest HoP - Head of Personel.
-Dobry departament na rozpoczęcie przygody, łatwy i nikt tego nie odczuje jeśli jest źle wykonywany
+Dobry departament na rozpoczęcie przygody z grą, łatwy i nie da się w nim niczego zepsuć.
 
-- Claun/Klaun * - Najbardziej ikoniczna profesja SS13. Jego jedynym celem życia jest wkurwianie ludzi, może dlatego ochrona ich nie znosi
+- Claun/Klaun * - Najbardziej ikoniczna profesja SS13. Jego jedynym celem życia jest wkurwianie ludzi.
 
 - Mime/Mim * - Przeciwieństwem Klauna jest cichy mim. Potrafi tworzyć niewidzialne rzeczy, a picie jego pustej butelki leczy go.
 
-- Janitor/Dozorca ** - Sprząta stacje z krwii by potem ludzie ślizgali się na mokrej podłodze. Wbrew pozorom dozorca posiada robustne wyposażenie do dyscyplinowania gagatków.
+- Janitor/Dozorca ** - Sprząta stacje z krwi by potem ludzie ślizgali się na mokrej podłodze. Wbrew pozorom dozorca posiada robustne wyposażenie do dyscyplinowania gagatków.
 
-- Chaplain/Ksiądz * - Szeroki wachlarz odgrywania. Modlitwy wysyłane do boga [admina] bd chętniej wysłuchiwane. Po za tym posiada kozacką zbroje.
+- Chaplain/Ksiądz * - Szeroki wachlarz odgrywania. Modlitwy wysyłane do boga [admina] bd chętniej wysłuchiwane. Po za tym posiada kozacką zbroję i broń.
 
-- Curator/Bibliotekarz * -
+- Curator/Bibliotekarz * - Zna wszystkie języki, prowadzi bibliotekę/czasopismo.
 
 - Cook/Kucharz *** - Załoganci choć z głodu nie zginą, to aby go zaspokoić swoje kroki skierują do Cb. Więc lepiej by twoje jedzenie nie było trujące ;)
 
 - Bartender/Barman *** - Przebywanie w barze poprawia ludziom nastrój. Załoganci do Cb przychodzący będą oczekiwać dobrej zabawy i drinków - twojej specjalności.
 
-- Botanist/Botanik *** - Kosmiczni Rasta-meni. Hodujesz rośliny 
+- Botanist/Botanik *** - Kosmiczni Rasta-meni. Łączy w sobie najlepsze cechy wielu zawodów. Luz departamentu cywilnego, potęga naukowego.
 
 ## Dostawy/Cargo
-Zajmuje się zaopatrzeniem dla stacji, zwierzchnikiem jest Quartermaster/Kwatermistrz
+Zajmuje się zaopatrzeniem dla stacji. Jest rzesza graczy uważająca że to Cargonia jest najpotężniejszym departamentem. Zwierzchnikiem jest Quartermaster/Kwatermistrz i HoP - Head of Personel
 
-- Cargo Technician / Technik dostawczy ** - Odpowiedzialny jest za handel stacji i rozsyłanie przesyłek.
+- Cargo Technician / Technik dostawczy ** - człowiek-allegro. Zajmuje się zamówieniami stacji i rozsyłaniem ich. Moim zdaniem fajniej nim się gra gdy jest fajny Kwatermistrz lub więcej ludzi na serwerze.
 
-- Shaftminer/górnik ***** - Wydobywa surowce dla stacji
+- Shaftminer/górnik ***** - Wydobywa surowce dla stacji na niebezpiecznej planecie zwanej Lavaland, najlepszych nagradza potężnymi artefaktami.
 
 ## Medycyna
+Gdy za horyzontem rozlega się ferror walk, tu w medycznym rozlega się również - walk o życie czołgających się ofiar wojny skąpanych krwią. Zwierzchnikiem jest CMO - Chef Medical Officer.
 
-- Paramedyk ** - 
+- Paramedyk ** - Człowiek-ambulans. Biega po stacji za rannymi, więc ma do czynienia z niebezpieczeństwami stacji z pierwszej ręki.
 
-- Chemist/Chemik *** -
+- Chemik *** - Mnogość substancji w grze daję pole do popisu i zabawę w ich testowaniu w postaci granatów !
 
-- Medyk **** -
+- Medyk **** - Nie łatwa profesja nie dla power-gamerów. Uzdrowieni i zadowoleni pacjenci muszą Ci wystarczyć za trud twej pracy, choć nowym graczom podobają się możliwości jakie oferuję chirurgia np. zamiana mózgami.
 
 ## Engineering/Inżynieria
-Zwierzchnikiem jest CE - Chef Engineering.
+Departament Inżynieryjny to pępowina stacji karmiąca ją, ale mogąca również zapewnić jej mini-armagedon od czego dzieli kilka przełączników. Zwierzchnikiem jest CE - Chef Engineering.
 
-- Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, 
+- Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, odpowiada za naprawy i dolepszanie stacji. W przypadku włamań inżynierów działa psychologiczny efekt żółtej kamizelki.
 
-- Atmospheric technican **** -
+- Atmospheric technican **** - Elita inżynieryjna, odpowiada za gaszenie pożarów i utrzymywaniem optymalnej atmosfery na stacji. W wolnych chwilach może tworzyć nowe gazy. Uważam że w tej profesji myślenia jest najwięcej.
 
 ## Science
+Naukowcy z reguły samo-odizolowują się od reszty stacji przez co omija ich sporo atrakcji i zagłębiają się w swych autystycznych projektach. Dział do eksperymentowania nie do gry.
 - Naukowiec *** ?
 - Robotyk *** ?
 

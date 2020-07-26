@@ -63,17 +63,22 @@ Naukowcy z reguły samo-odizolowują się od reszty stacji przez co omija ich sp
 
 - Robotyk *** - Tworzą m.in. cyborgi w które wcielają się gracze po śmierci. Zazwyczaj pół rundy buduje swego mecha by drugie pół kozaczyć nim po stacji.
 
-- Naukowiec#R&D ** - Klika na priorytetowe pozycje w drzewku technologicznym by stacja mogła drukować nowe rzeczy w protolathe.
-- Naukowiec#Nanity ?- 
-- Naukowiec#Ksenobiolog *** - Botanik lvl up tyle że na zadupiu stacji. P.S. poradnik nie ułożony pod początkujących graczy.
-- Naukowiec#Toksyny ?- Tworzy najpotężniejszą w grze bombę UWAGA: Na stacji możesz jej użyć tylko przeciw blobowi.
-- Naukowiec#Circuity **** - Czyli programowanie nowych urządzeń. Jest to tak zaawansowane że sporadycznie widuje się by ktoś ich używał.
+* Scientist/Naukowiec - Ma w sobie kilka profesji w które może się zagłębić:
+** R&D ** - Klika na priorytetowe pozycje w drzewku technologicznym by stacja mogła drukować nowe rzeczy w protolathe.
+** Nanity ?- 
+** Ksenobiolog *** - Botanik lvl up tyle że na zadupiu stacji. P.S. poradnik nie ułożony pod początkujących graczy.
+** Toksyny ?- Tworzy najpotężniejszą w grze bombę UWAGA: Na stacji możesz jej użyć tylko przeciw blobowi.
+** Circuity **** - Czyli programowanie nowych urządzeń. Jest to tak zaawansowane że sporadycznie widuje się by ktoś ich używał.
 
 ## Security
+
+Często wygląda jakby Kapitan był głową tylko tego departamentu a reszta to dodatki.
+Kapitan>HoS>Warden>Security Officer>Deputy
+
 - Deputy **/***** - poziom zakłada że bezwględnie słuchasz innych
-- Sec officer *****
-- Warden *****
-- Detectiv ****
+- Sec officer ***** - 
+- Warden ***** - Pilnuje więźniów i zbrojowni ze śmiertelnymi brońmi.
+- Detectiv **
 - Lawyer ***
 - Brig physican ****
 

@@ -1,6 +1,12 @@
 Najtrudniejszymi zawodami są: Shaftminer, warden, security officer. Nie powinieneś grać jako sec gdy nie znasz prawa, dotykać rur czy emiterów jako inżynier gdy nie przeczytałeś poradnika SM lub inny inżynier cię nie kontroluje, grać jako głowa departamentu gdy się na nim nie znasz, chyba że jest mało osób na serwerze.
 
-Gwiazdki przy zawodzie oznaczają pozioim trudności
+Gwiazdki przy zawodzie oznaczają poziom trudności:
+
+* - nie wymaga żadnej nauki
+** - Łatwy
+*** - Łatwy ale wymaga otwartej wiki by mieć otwarte przepisy.
+**** - Trudny
+***** - Trudny i wysoka śmiertelność
 
 ## Asystent *
 Teoretycznie asystent jak sama nazwa wskazuje powinien asystować innym, przy okazji ucząc się nowych zawodów. W praktyce  ponieważ asystent nie ma żadnych obowiązków i nie rzuca się w oczy, wybierany jest też przez doświadczonych graczy. Jako asystent możesz liczyć na dodatkowy dostęp u HoP-a.
@@ -41,20 +47,30 @@ Gdy za horyzontem rozlega się ferror walk, tu w medycznym rozlega się równie�
 
 - Medyk **** - Nie łatwa profesja nie dla power-gamerów. Uzdrowieni i zadowoleni pacjenci muszą Ci wystarczyć za trud twej pracy, choć nowym graczom podobają się możliwości jakie oferuję chirurgia np. zamiana mózgami.
 
+- Virusolog ? - 
+
+- Genetyk ? -
+
 ## Engineering/Inżynieria
 Departament Inżynieryjny to pępowina stacji karmiąca ją, ale mogąca również zapewnić jej mini-armagedon od czego dzieli kilka przełączników. Zwierzchnikiem jest CE - Chef Engineering.
 
-- Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, odpowiada za naprawy i dolepszanie stacji. W przypadku włamań inżynierów działa psychologiczny efekt żółtej kamizelki.
+- Station Enginer/Majster **** - Ustawia jakże ważny prąd dla stacji, odpowiada za naprawy i dolepszanie stacji. W przypadku włamań inżynierów działa psychologiczny efekt żółtej kamizelki. UWAGA: Ucz się ustawiać SM poza godzinami wieczornymi gdy jest mało graczy.
 
 - Atmospheric technican **** - Elita inżynieryjna, odpowiada za gaszenie pożarów i utrzymywaniem optymalnej atmosfery na stacji. W wolnych chwilach może tworzyć nowe gazy. Uważam że w tej profesji myślenia jest najwięcej.
 
 ## Science
-Naukowcy z reguły samo-odizolowują się od reszty stacji przez co omija ich sporo atrakcji i zagłębiają się w swych autystycznych projektach. Dział do eksperymentowania nie do gry.
-- Naukowiec *** ?
-- Robotyk *** ?
+Naukowcy z reguły samo-odizolowują się od reszty stacji przez co omija ich sporo atrakcji i zagłębiają się w swych autystycznych projektach. Dział do eksperymentowania nie do gry. Zwierzchnikiem jest RD - Research Director. 
+
+- Robotyk *** - Tworzą m.in. cyborgi w które wcielają się gracze po śmierci. Zazwyczaj pół rundy buduje swego mecha by drugie pół kozaczyć nim po stacji.
+
+- Naukowiec#R&D ** - Klika na priorytetowe pozycje w drzewku technologicznym by stacja mogła drukować nowe rzeczy w protolathe.
+- Naukowiec#Nanity ?- 
+- Naukowiec#Ksenobiolog *** - Botanik lvl up tyle że na zadupiu stacji. P.S. poradnik nie ułożony pod początkujących graczy.
+- Naukowiec#Toksyny ?- Tworzy najpotężniejszą w grze bombę UWAGA: Na stacji możesz jej użyć tylko przeciw blobowi.
+- Naukowiec#Circuity **** - Czyli programowanie nowych urządzeń. Jest to tak zaawansowane że sporadycznie widuje się by ktoś ich używał.
 
 ## Security
-- Deputy *** ?
+- Deputy **/***** - poziom zakłada że bezwględnie słuchasz innych
 - Sec officer *****
 - Warden *****
 - Detectiv ****

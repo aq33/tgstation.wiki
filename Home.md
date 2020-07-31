@@ -7,7 +7,7 @@
 * [[Podstawy Interfejsu i Sterowania]]
 * [[Przydatna wiedza początkujących]]
 ## Role
-* [[Barman [WIP]]]
+* [[Barman [WIP] ]]
 * [[Botanik]]
 * [[Organizmy Silikonowe]]
 * [[Paramedyk]]

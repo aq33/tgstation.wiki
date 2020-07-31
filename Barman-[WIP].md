@@ -3,11 +3,12 @@ Barman to dość prosta robota, która jest przyjazna dla nowych graczy i jednoc
 Trudność - XX
 Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny.
 
-## Miejsce pracy i sprzęt
+## Miejsce pracy
+Twoim królestwem jest bar (połączony bezpośrednio z kuchnią) i twoje zaplecze. Kolejno bar z Box Station i Meta Station:
 
-Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów. Twoim królestwem jest bar (połączony z kuchnią). Kolejno bar z Box Station i Meta Station:
-![](https://wiki.beestation13.com/w/images/e/e1/Bar.png)
-![](https://media.discordapp.net/attachments/728387975989166130/738743561062711356/BarMetaStation.png?width=368&height=459)
+![](https://media.discordapp.net/attachments/728387975989166130/738746400317374519/DwaBary.png?width=934&height=459)
+
 Obrazki mogą być lekko przestarzałe ale nowe zmiany nie są wielkie.
 
-
+## Sprzęt
+Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów. 

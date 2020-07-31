@@ -48,7 +48,11 @@ Barmaństwo jest dość łatwym zawodem. By zrobić drinka trzeba na początku m
 ![](https://media.discordapp.net/attachments/728387975989166130/738779667687014522/unknown.png?width=1001&height=402)
 
 Oto panele obu maszyn. Podzielone są na kilka części:
+
 STATUS (czerwony) - Stan maszyny. Pokauje energię dozownika. Energia jest równo przekładana na ilość wylewanej cieczy. Energia z czasem powoli się odnawia.
+
 PRZEPISY (zielony) - Można nagrać i zapisać często używane przepisy na drinki by ułatwić sobie pracę, choć osobiście rzadko widzę by ktokolwiek tego używał.
+
 DOZOWNIK (niebieski) - Najważniejsza część maszyny, czyli jej panel dozowania. Widzimy tutaj wszystko, co maszyna może wypluć. Ważne jest by było w niej jakieś naczynie, inaczej nie będzie działać. Klikając na nazwę cieczy podawana jest ona do naczynia. Przyciski z plusem w prawej górnej części regulują ile cieczy będzie dozowane. Ważne jest by ustawić ilość przed dodaniem składnika, by przypadkiem nie dodać za dużo lub za mało.
-NACZYNIE (fioletowy) - Pokazuje stan naczynia, które zostało umieszczone w dozowniku. Przyciskami z minusem wyleją określoną ilość cieczy ze zbiornika. Ważne jest by pamiętać że wylewa się wtedy zawartość, a nie określony składnik. Jeżeli przypadkiem wleje się za dużo czegoś najlepiej jest zacząć od nowa. Przycisk Eject "wyjmie" szklankę do naszej ręki.
+
+NACZYNIE (fioletowy) - Pokazuje stan naczynia, które zostało umieszczone w dozowniku. Jeżeli żadnego nie ma, to to pole nie pokaże się w całości. Przyciski z minusem wyleją określoną ilość cieczy ze zbiornika. Ważne jest by pamiętać że wylewa się wtedy zawartość, a nie określony składnik. Jeżeli przypadkiem wleje się za dużo czegoś, najlepiej jest zacząć od nowa. Przycisk EJECT "wyjmie" szklankę prosto do ręki.

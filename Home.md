@@ -22,7 +22,9 @@
 ## Development
 * [[Podstawy Gita i wprowadzania zmian]]
 ## Literatura
-* [[Mój stary to fanatyk maxcapów]]
-* [[Woody's Got Wood]]
 * [[Cytaty]]
+* [[Mój stary to fanatyk maxcapów]]
+* [[Pierwszy dzień na Aquila Station 13]]
+* [[Woody's Got Wood]]
+
 

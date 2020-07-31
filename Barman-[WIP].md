@@ -42,7 +42,7 @@ Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów.
 
 ![](https://wiki.beestation13.com/w/images/6/61/Shotgun.png) ![](https://media.discordapp.net/attachments/728387975989166130/738771715923902517/unknown.png) Double-Barreled Shotgun i Beanbag Slug- Twoja broń. Barman ma pozwolenie na noszenie tej strzelby i amunicji. Strzelba mieści dwa pociski. Przy kliknięciu na nią wypadają. Amunicja ta zadaje 10 obrażeń brute i ma sporą szansę na wywrócenie przeciwnika. Więcej amunicji można wydrukować w Autolathe w cargo. EMAG Autolathe może też drukować Buckshot (czerwoną amunicję) zadającą 60 brute, którą normalnie można zdobyć tylko w zbrojowni.
 
-##Robienie drinków
+## Robienie drinków
 Barmaństwo jest dość łatwym zawodem. By zrobić drinka trzeba na początku mieć naczynie. Szklanka jest najlepsza. Wsadzamy naczynie do jednej z dwóch maszyn w barze i klikając na nią wchodzimy w interfejs.
 
 ![](https://media.discordapp.net/attachments/728387975989166130/738779667687014522/unknown.png?width=1001&height=402)

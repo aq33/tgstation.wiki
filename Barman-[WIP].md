@@ -1,6 +1,7 @@
 Barman to dość prosta robota, która jest przyjazna dla nowych graczy i jednocześnie służy jako wprowadzenie do chemii. Jako barman posiadasz jedno proste zobowiązanie - zaopatruj załogę w wybrany przez nich alkohol. Jeżeli dobrze grasz to będziesz jedną z nielicznych osób lubianych przez całą stację.
 
 Trudność - XX
+
 Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny.
 
 ## Miejsce pracy
@@ -12,3 +13,21 @@ Obrazki mogą być lekko przestarzałe ale nowe zmiany nie są wielkie.
 
 ## Sprzęt
 Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów. 
+
+![](https://media.discordapp.net/attachments/728387975989166130/738755778588049458/unknown.png) Booze Dispenser i Soda Dispenser - źródło zdecydowanej większości składników drinków. Pierwszy daje alkohole, a drugi składniki pozbawione % (typu lód czy sok). O ich użyciu w kolejnej sekcji.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738759061142765638/unknown.png) Booze-O-Mat - maszyna z której dostaniesz (prawie) resztę składników, których nie ma w obu dispenserach. Twoje główne źródło szklanek, kieliszków i flaszek.
+
+![](https://wiki.beestation13.com/w/images/9/92/Sunglasses.png) Beer Goggles - specjalne okulary barmana. Dają nie tylko ochronę przed flashem, ale też pozwalają przy akcji examine zobaczyć szczegółowy skład szklanki.
+
+![](https://wiki.beestation13.com/w/images/c/c4/Barbook.png) Książka Barmańska - wysyła do strony z przepisami na jedzenie i drinki. Dobra dla nowych graczy, lecz praktyczniej jest mieć tą stronę otwartą w przeglądarce.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738763629947781200/unknown.png) BarDrobe - maszyna zawierająca sporo rzeczy przydatnych barmanowi. Są to w zdecydowanej większości ubrania, lecz można tam znaleźć też kilka fajnych rzeczy.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738764581434032179/unknown.png) Szafa - zawiera pełno piwa i nieco materiałów przydatnych w ulepszaniu baru. Można tam oczywiście przechowywać własności lub się ukryć. Ma zamek otwieramy/blokowany ID.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738764702041112616/unknown.png) Beer keg - beczka pełna taniego piwa.
+
+![](https://wiki.beestation13.com/w/images/2/22/Shaker.png) Shaker - można nim mieszać drinki. Pro tip: nie musisz, bez tego drinki są już zmieszane.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738764905896738896/unknown.png) All-In-One Grinder - uniwersalny mikser, taki sam jak w Chemii i Xenobiologii. Można do niego włożyć beaker (lub inny szklanko-podobny pojemnik) i zmielić zawartość. Przydatne, jeżeli chce się zrobić drinka wymagającego płynnej plazmy lub uranu.

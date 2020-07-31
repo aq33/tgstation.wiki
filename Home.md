@@ -9,6 +9,7 @@
 ## Role
 * [[Barman [WIP] ]]
 * [[Botanik]]
+* [[Kurator]]
 * [[Organizmy Silikonowe]]
 * [[Paramedyk]]
 * [[Xenobiolog]]

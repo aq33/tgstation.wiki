@@ -22,12 +22,16 @@ Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów.
 
 ![](https://wiki.beestation13.com/w/images/c/c4/Barbook.png) Książka Barmańska - wysyła do strony z przepisami na jedzenie i drinki. Dobra dla nowych graczy, lecz praktyczniej jest mieć tą stronę otwartą w przeglądarce.
 
-![](https://media.discordapp.net/attachments/728387975989166130/738763629947781200/unknown.png) BarDrobe - maszyna zawierająca sporo rzeczy przydatnych barmanowi. Są to w zdecydowanej większości ubrania, lecz można tam znaleźć też kilka fajnych rzeczy.
+![](https://media.discordapp.net/attachments/728387975989166130/738763629947781200/unknown.png) BarDrobe - maszyna zawierająca sporo przedmiotów przydatnych barmanowi. Są to w zdecydowanej większości ubrania, lecz można tam znaleźć też kilka innych dziwów.
 
-![](https://media.discordapp.net/attachments/728387975989166130/738764581434032179/unknown.png) Szafa - zawiera pełno piwa i nieco materiałów przydatnych w ulepszaniu baru. Można tam oczywiście przechowywać własności lub się ukryć. Ma zamek otwieramy/blokowany ID.
+![](https://media.discordapp.net/attachments/728387975989166130/738764581434032179/unknown.png) Szafa - zawiera pełno piwa i nieco materiałów przydatnych w ulepszaniu baru. Można tam oczywiście przechowywać własności lub się ukryć. Ma zamek otwierany/blokowany ID.
 
 ![](https://media.discordapp.net/attachments/728387975989166130/738764702041112616/unknown.png) Beer keg - beczka pełna taniego piwa.
 
 ![](https://wiki.beestation13.com/w/images/2/22/Shaker.png) Shaker - można nim mieszać drinki. Pro tip: nie musisz, bez tego drinki są już zmieszane.
 
-![](https://media.discordapp.net/attachments/728387975989166130/738764905896738896/unknown.png) All-In-One Grinder - uniwersalny mikser, taki sam jak w Chemii i Xenobiologii. Można do niego włożyć beaker (lub inny szklanko-podobny pojemnik) i zmielić zawartość. Przydatne, jeżeli chce się zrobić drinka wymagającego płynnej plazmy lub uranu.
+![](https://media.discordapp.net/attachments/728387975989166130/738764905896738896/unknown.png) All-In-One Grinder - uniwersalny mikser, taki sam jak na przykład w Chemii i Xenobiologii. Można do niego włożyć beaker (lub inny szklanko-podobny pojemnik) i zmielić zawartość. Przydatne, jeżeli chcesz zrobić drinka wymagającego płynnej plazmy lub uranu.
+
+![](https://wiki.beestation13.com/w/images/e/e7/Armorvest.png) Armor Vest - kamizelka kuloodporna, taka sama jaką posiada SEC. Umożliwia noszenie strzelby w slocie ubrania i daje dobrą obronę.
+
+![](https://wiki.beestation13.com/w/images/6/61/Shotgun.png) ![](https://media.discordapp.net/attachments/728387975989166130/738771715923902517/unknown.png) Double-Barreled Shotgun i Beanbag Slug- Twoja broń. Barman ma pozwolenie na noszenie tej strzelby i amunicji. Strzelba mieści dwa pociski. Przy kliknięciu na nią wypadają. Amunicja ta zadaje 10 obrażeń brute i ma sporą szansę na wywrócenie przeciwnika. Więcej amunicji można wydrukować w Autolathe w cargo. EMAG Autolathe może też drukować Buckshot (czerwoną amunicję) zadającą 60 brute, którą normalnie można zdobyć tylko w zbrojowni.

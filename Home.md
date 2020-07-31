@@ -7,16 +7,17 @@
 * [[Podstawy Interfejsu i Sterowania]]
 * [[Przydatna wiedza początkujących]]
 ## Role
-* [[Paramedyk]]
+* [[Barman [WIP]]]
 * [[Botanik]]
-* [[Zaawansowany Botanik|Zaawansowana botanika]]
-* [[Xenobiolog]]
 * [[Organizmy Silikonowe]]
+* [[Paramedyk]]
+* [[Xenobiolog]]
 ## Mechaniki
 * [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]
 * [[Powrót do gry po śmierci]]
 * [[Ustawianie Prądu Super Materią (SM)]]
 * [[Ustawianie Prądu Super Materią (SM) - Stacja Pubby]]
+* [[Zaawansowany Botanik|Zaawansowana botanika]]
 ## Development
 * [[Podstawy Gita i wprowadzania zmian]]
 ## Literatura

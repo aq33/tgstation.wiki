@@ -28,10 +28,27 @@ Barman posiada kilka maszyn niezbędnych do pracy, jak i kilka gadżetów.
 
 ![](https://media.discordapp.net/attachments/728387975989166130/738764702041112616/unknown.png) Beer keg - beczka pełna taniego piwa.
 
+![](https://media.discordapp.net/attachments/728387975989166130/738773866343694336/unknown.png) Dish Drive - niepozornie przydatna maszyna będąca tylko na niektórych mapach. Automatycznie przyciąga ona puste naczynia (jak i potłuczone szkło). Klikając na niego automatycznie podaje do ręki ostatnią wciągniętą rzecz. Bardzo wygodne i pomocne, szybciej podaje szklanki niż Booze-O-Mat, w którym trzeba wejść w menu. Ważne jest jednak pamiętać że będzie on automatycznie wciągać puste szklanki wyjęte właśnie z owego automatu, co często naprawdę łapie nowych graczy!
+
 ![](https://wiki.beestation13.com/w/images/2/22/Shaker.png) Shaker - można nim mieszać drinki. Pro tip: nie musisz, bez tego drinki są już zmieszane.
 
 ![](https://media.discordapp.net/attachments/728387975989166130/738764905896738896/unknown.png) All-In-One Grinder - uniwersalny mikser, taki sam jak na przykład w Chemii i Xenobiologii. Można do niego włożyć beaker (lub inny szklanko-podobny pojemnik) i zmielić zawartość. Przydatne, jeżeli chcesz zrobić drinka wymagającego płynnej plazmy lub uranu.
 
+![](https://media.discordapp.net/attachments/728387975989166130/738775453556408390/unknown.png) Znak baru - klikając można ustawić fajną grafikę.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738775654413369444/unknown.png) Szfa grająca - najbardziej wielbione narzędzie w barze. Osoby z uprawnieniem mogą grać piosenki z playlisty. Twój skarb i cel wielu greytiderów. Można ją relokować za pomocą klucza francuskiego.
+
 ![](https://wiki.beestation13.com/w/images/e/e7/Armorvest.png) Armor Vest - kamizelka kuloodporna, taka sama jaką posiada SEC. Umożliwia noszenie strzelby w slocie ubrania i daje dobrą obronę.
 
 ![](https://wiki.beestation13.com/w/images/6/61/Shotgun.png) ![](https://media.discordapp.net/attachments/728387975989166130/738771715923902517/unknown.png) Double-Barreled Shotgun i Beanbag Slug- Twoja broń. Barman ma pozwolenie na noszenie tej strzelby i amunicji. Strzelba mieści dwa pociski. Przy kliknięciu na nią wypadają. Amunicja ta zadaje 10 obrażeń brute i ma sporą szansę na wywrócenie przeciwnika. Więcej amunicji można wydrukować w Autolathe w cargo. EMAG Autolathe może też drukować Buckshot (czerwoną amunicję) zadającą 60 brute, którą normalnie można zdobyć tylko w zbrojowni.
+
+##Robienie drinków
+Barmaństwo jest dość łatwym zawodem. By zrobić drinka trzeba na początku mieć naczynie. Szklanka jest najlepsza. Wsadzamy naczynie do jednej z dwóch maszyn w barze i klikając na nią wchodzimy w interfejs.
+
+![](https://media.discordapp.net/attachments/728387975989166130/738779667687014522/unknown.png?width=1001&height=402)
+
+Oto panele obu maszyn. Podzielone są na kilka części:
+STATUS (czerwony) - Stan maszyny. Pokauje energię dozownika. Energia jest równo przekładana na ilość wylewanej cieczy. Energia z czasem powoli się odnawia.
+PRZEPISY (zielony) - Można nagrać i zapisać często używane przepisy na drinki by ułatwić sobie pracę, choć osobiście rzadko widzę by ktokolwiek tego używał.
+DOZOWNIK (niebieski) - Najważniejsza część maszyny, czyli jej panel dozowania. Widzimy tutaj wszystko, co maszyna może wypluć. Ważne jest by było w niej jakieś naczynie, inaczej nie będzie działać. Klikając na nazwę cieczy podawana jest ona do naczynia. Przyciski z plusem w prawej górnej części regulują ile cieczy będzie dozowane. Ważne jest by ustawić ilość przed dodaniem składnika, by przypadkiem nie dodać za dużo lub za mało.
+NACZYNIE (fioletowy) - Pokazuje stan naczynia, które zostało umieszczone w dozowniku. Przyciskami z minusem wyleją określoną ilość cieczy ze zbiornika. Ważne jest by pamiętać że wylewa się wtedy zawartość, a nie określony składnik. Jeżeli przypadkiem wleje się za dużo czegoś najlepiej jest zacząć od nowa. Przycisk Eject "wyjmie" szklankę do naszej ręki.

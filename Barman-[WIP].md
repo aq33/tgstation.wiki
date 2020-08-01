@@ -2,7 +2,7 @@ Barman to dość prosta robota, która jest przyjazna dla nowych graczy i jednoc
 
 Trudność - XX
 
-Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny.
+Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny w barze.
 
 ## Miejsce pracy
 Twoim królestwem jest bar (połączony bezpośrednio z kuchnią) i twoje zaplecze. Kolejno bar z Box Station i Meta Station:
@@ -56,3 +56,13 @@ PRZEPISY (zielony) - Można nagrać i zapisać często używane przepisy na drin
 DOZOWNIK (niebieski) - Najważniejsza część maszyny, czyli jej panel dozowania. Widzimy tutaj wszystko, co maszyna może wypluć. Ważne jest by było w niej jakieś naczynie, inaczej nie będzie działać. Klikając na nazwę cieczy podawana jest ona do naczynia. Przyciski z plusem w prawej górnej części regulują ile cieczy będzie dozowane. Ważne jest by ustawić ilość przed dodaniem składnika, by przypadkiem nie dodać za dużo lub za mało.
 
 NACZYNIE (fioletowy) - Pokazuje stan naczynia, które zostało umieszczone w dozowniku. Jeżeli żadnego nie ma, to to pole nie pokaże się w całości. Przyciski z minusem wyleją określoną ilość cieczy ze zbiornika. Ważne jest by pamiętać że wylewa się wtedy zawartość, a nie określony składnik. Jeżeli przypadkiem wleje się za dużo czegoś, najlepiej jest zacząć od nowa. Przycisk EJECT "wyjmie" szklankę prosto do ręki.
+
+Klikając na pojemnik który trzymamy w używanej ręce można kontrolować ile chcemy przelewać.
+
+![](https://media.discordapp.net/attachments/728387975989166130/739086714039042078/unknown.png) Komunikat, który przy każdym kliknięciu pokazuje ile teraz będzie się przelewać. Ważne - dla każdej szklanki jest osobno.
+
+Można też przelewać płyn z jednego naczynia do drugiego. Jest to przydatne chociażby w przypadku mieszania drinków lub robienia napoju który wymaga czegoś spoza automatu. Trzeba, trzymając w ręce jeden pojemnik, kliknąć na drugi w drugiej dłoni lub na stole. 
+
+![](https://media.discordapp.net/attachments/728387975989166130/739087075097182238/unknown.png) Komunikat przelania zawartości jednej szklanki do drugiej. Towarzyszy temu dźwięk.
+
+![](https://media.discordapp.net/attachments/728387975989166130/739087895696113674/unknown.png) Przykład mieszania podstawowego drinka (do 20u whiskey dodane zostało 10u coli). Przy sukcesywnym zmieszaniu składników powinien być słyszalny dźwięk, jest też właśnie ten komunikat.

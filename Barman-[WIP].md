@@ -67,4 +67,4 @@ Można też przelewać płyn z jednego naczynia do drugiego. Jest to przydatne c
 
 ![](https://media.discordapp.net/attachments/728387975989166130/739087895696113674/unknown.png) Przykład mieszania podstawowego drinka (do 20u whiskey dodane zostało 10u coli). Przy sukcesywnym zmieszaniu składników powinien być słyszalny dźwięk, jest też właśnie ten komunikat. Jeżeli nowy drink jest w szklance, to dostanie też unikatowy wygląd!
 
-[Księga Drinków i Potraw - twój najlepszy przyjaciel. Zawsze miej to otwarte na boku](wiki.beestation13.com/view/Guide_to_food_and_drinks)
+[Księga Drinków i Potraw - twój najlepszy przyjaciel. Zawsze miej to otwarte na boku](wiki.beestation13.com/view/Guide_to_food_and_drinks) LINK NIE DZIAŁA FIX PLS

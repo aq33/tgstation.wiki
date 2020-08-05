@@ -94,7 +94,7 @@ Jako barman masz naprwdę może możliwości, kreatywność górą.
 
 - Wywal małpę do kosza lub daj ją kucharzowi, twoimi zwierzątkami są drony. Zaufaj mi.
 
-- Możesz ~~podjebać~~ poprosić o chem dispenser z med za pomocą klucza francuskiego. Daje on kilka fajnych składkinów.
+- Możesz ~~podjebać~~ poprosić o chem dispenser z med za pomocą klucza francuskiego. Daje on kilka fajnych składników.
 
 - Bez kamizelki wyglądasz lepiej lecz nie możesz nosić dwururki na plecach.
 

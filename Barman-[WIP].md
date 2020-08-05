@@ -80,6 +80,8 @@ Masz kilka możliwości:
 
 - Zamień podłogę na prawdziwą salę disco. Najpierw należy dodać kable do szkła, a potem do tego - metal. Takie płytki mogą być konfigurowane multitoolem!
 
+- Multitool zmienia kolor żarówek.
+
 - Zakumpluj się z dronami, to twoi BFF.
 
 - Całkowicie zniszcz ścianę oddzielającą pokój przerw i bar i powiększ trzykrotnie swoje królestwo.

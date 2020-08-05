@@ -110,7 +110,7 @@ Jako barman masz naprwdę może możliwości, kreatywność górą.
 
 - Drinki tripple/quadruple/quintiple sec i beepsky smash leczą sec.
 
-- Niektóre napoje mogą pomóc z za niską lub za wysoką temperaturą. Przydładami mogą być antifreeze i sojowe latte, jak i lemon-lime i ice tea.
+- Niektóre napoje mogą pomóc z za niską lub za wysoką temperaturą. Przykładami mogą być antifreeze i sojowe latte, jak i lemon-lime i ice tea.
 
 - Nie jesteś gliną, twoja broń jest do samoobrony.
 

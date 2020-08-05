@@ -67,4 +67,49 @@ Można też przelewać płyn z jednego naczynia do drugiego. Jest to przydatne c
 
 ![](https://media.discordapp.net/attachments/728387975989166130/739087895696113674/unknown.png) Przykład mieszania podstawowego drinka (do 20u whiskey dodane zostało 10u coli). Przy sukcesywnym zmieszaniu składników powinien być słyszalny dźwięk, jest też właśnie ten komunikat. Jeżeli nowy drink jest w szklance, to dostanie też unikatowy wygląd!
 
-[Księga Drinków i Potraw](wiki.beestation13.com/view/Guide_to_food_and_drinks)  - twój najlepszy przyjaciel. Zawsze miej to otwarte na boku.
+[Księga Drinków i Potraw](https://wiki.beestation13.com/view/Guide_to_food_and_drinks)  - twój najlepszy przyjaciel. Zawsze miej to otwarte na boku.
+
+## Odpicowywanie swojego baru
+Co robić jako barman gdy nikt nie prosi cię o napój? Ulepsz swoje miejsce pracy!
+
+Na początek rundy w twojej szafce będzie trochę materiałów, jak metal, szkło, czy kable. Znajdzie się tam też klucz francuski i łom. Z baru też całkiem niedaleko do dormsów lub schowka z narzędziami, gdzie znajdzie się reszta potrzebnych rzeczy.
+
+Masz kilka możliwości:
+
+- Zmień ustawienie stołów bądź zastąp je szklanymi i zrób nowe środkowisko. Metalowe rozmontowuje się wpierw spawaczem (pamiętaj o masce spawarskiej!) a potem kluczem. Pamiętaj że chodzenie po szklanych stołach niszczy je.
+
+- Zamień podłogę na prawdziwą salę disco. Najpierw należy dodać kable do szkła, a potem do tego - metal. Takie płytki mogą być konfigurowane multitoolem!
+
+- Zakumpluj się z dronami, to twoi BFF.
+
+- Całkowicie zniszcz ścianę oddzielającą pokój przerw i bar i powiększ trzykrotnie swoje królestwo.
+
+- Użyj airlock painter (spryskiwacz do malowania drzwi) aby zmienić wygląd drzwi. Od dziś twoje zaplecze to strefa command!
+
+Jako barman masz naprwdę może możliwości, kreatywność górą.
+
+## Porady i tipy
+
+- Wywal małpę do kosza lub daj ją kucharzowi, twoimi zwierzątkami są drony. Zaufaj mi.
+
+- Możesz ~~podjebać~~ poprosić o chem dispenser z med za pomocą klucza francuskiego. Daje on kilka fajnych składkinów.
+
+- Bez kamizelki wyglądasz lepiej lecz nie możesz nosić dwururki na plecach.
+
+- Zatrute drinki są dobrym narzędziem mordu.
+
+- Mleczny krem, sok pomarańczowy, sok z limonki i sok z pomidora leczą małe ilości kolejno: brute, oxygen, toxin i burn damage.
+
+- Sok bananowy i 'nic' leczą klauna i mima.
+
+- Sok z marchwi leczy oczy.
+
+- Hooch leczy asystentów.
+
+- Drinki tripple/quadruple/quintiple sec i beepsky smash leczą sec.
+
+- Niektóre napoje mogą pomóc z za niską lub za wysoką temperaturą. Przydładami mogą być antifreeze i sojowe latte, jak i lemon-lime i ice tea.
+
+- Nie jesteś gliną, twoja broń jest do samoobrony.
+
+- EMAG'owany znak baru dostaje dodadkową grafikę.

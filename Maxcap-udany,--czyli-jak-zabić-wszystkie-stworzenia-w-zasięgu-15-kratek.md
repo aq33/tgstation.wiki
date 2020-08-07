@@ -1,5 +1,7 @@
 Witajcie! Jeżeli graliście wcześniej na Aquila Station słyszeliście wielokrotnie frazę "maxcap udany". Pewnie zastanawiacie się czemu zawsze się to mówi chwilę przed dużym wybuchem, ja dzisiaj wszystko wam wyjaśnię.
 
+**Ale przede wszystkim, jeżeli nie jest się antagonistą lub nie ma się powodu aby coś wysadzić, to nie róbmy tego bo bardzo łatwo zostać za to zbanowanym. Jeżeli runda się skończyła, to dopiero wtedy zasady zabijania nie obowiązują i możemy mordować dowoli, w tym wysadzać bomby.**
+
 ### Laboratorium Toksyn
 W laboratorium toksyn znajdują się wszystkie materiały potrzebne do konstrukcji bomb. Są w nim detonatory, Tank Transfer Valve'y, inaczej TTV, oraz komora spalania, gdzie pozyskujemy ważne gazy. Znajdują się też tam scrubbery, które wysysają wybrane gazy z powietrza lub włożonego kanistra.
 

@@ -1,4 +1,4 @@
-Witajcie! Jeżeli graliście wcześniej na Aquila Station słyszeliście wielokrotnie frazę "maxcap udany". Pewnie zastanawiacie się czemu zawsze się to mówi chwilę przed dużym wybuchem, ja dzisiaj wszystko wam wyjaśnię.
+Witajcie! Jeżeli graliście wcześniej na Aquila Station słyszeliście wielokrotnie frazę "maxcap udany". Pewnie zastanawiacie się czemu zawsze się to mówi chwilę przed dużym wybuchem, ja dzisiaj wszystko wam wyjaśnię. Na samym dole jest link do wersji wideo.
 
 **Ale przede wszystkim, jeżeli nie jest się antagonistą lub nie ma się powodu aby coś wysadzić, to nie róbmy tego bo bardzo łatwo zostać za to zbanowanym. Jeżeli runda się skończyła, to dopiero wtedy zasady zabijania nie obowiązują i możemy mordować dowoli, w tym wysadzać bomby.**
 
@@ -51,3 +51,7 @@ Pułapki na myszy: Komediowe złoto, do znalezienia w tunelach technicznych lub 
 * Włamywania się, dodatkowo, eksplozja zapewnia że ochrona niechętnie cię powstrzyma.
 * Wyłamywania twojego Brata Krwi z permabrigu.
 * Mówieniu "Maxcap udany" całą rundę aż wkońcu wybuchnie, nie robiąc nic.
+
+
+Link do mojego poradnika zrobionego na szybko
+https://youtu.be/0YKG7yIyy7Y

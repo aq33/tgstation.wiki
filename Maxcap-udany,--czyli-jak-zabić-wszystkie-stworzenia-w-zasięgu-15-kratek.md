@@ -26,3 +26,28 @@ W skróconej wersji działania bomb, gorący łatwopalny gaz i zimny tlen robi b
 14. Podłącz plazmę do heatera.
 Brawo! masz już prawie wszystko, teraz już z górki.
 15. W pewnej maszynie możesz zdobyć air i plasma tanki, inaczej nazywane małymi kanistrami (przeze mnie). Są to przedmioty, które wkładamy do przenośnego scrubbera, upewniamy się że jest zaznaczone 02, **A nasze małe kanistry są w scrubberze, po czym dopiero włączamy, bo inaczej może zabrać nam ciśnienie z pokoju.**Robimy tak aż oba tanki są puste, po czym wkładamy je w nasze pompy, i po sprawdzeniu analyzerem czy temperatury się zgadzają, to nastawiamy kierunek na IN, output na jak najwięcej, włączamy i czekamy aż kanistry mają po około 2532 kPa zimnego tlenu i gorącej plazmy. Wsadzamy je oba na tank transfer valve, i powinniśmy mieć coś takiego: ![](https://wiki.beestation13.com/w/images/d/dd/Explosivebombthatgoesboom.png)
+
+16. Teraz najłatwiejszy krok, zostało nam zastosować detonator. Mamy detonatory które są odbiornikami i nadajnikami. Pierw używamy ich w ręce aby dać im jakieś ustawienia, potem używamy śrubokrętu i przyczepiamy do ładunku. Możemy też przyczepić do siebie dwa różne detonatory, aby otrzymać np. coś co wysyła sygnał jeżeli umrzemy.
+Detonatory:
+Remote Signaling Device, nadajnik i odbiornik. Jeżeli nadamy sygnał x z jednego, to wszystkie inne nastawione na sygnał x wydadzą odgłos, oznaczający że próbują aktywować cokolwiek do czego są przymocowane.
+Igniter, NIE. Jest to prawie zupełnie bezużyteczne, jedyne co robi ten odbiornik to tworzy podpalające łatwopalne rzeczy iskry.
+Proximity sensor, nadajnik. To czujnik ruchu.
+Timer, nadajnik. To Timer, ustawia się czas, włączamy i dajemy na bombę, lub używamy jako opóźnienie z remote signaling device.
+
+Detonatory ze zhackowanego vendomatu z primary tool storage lub toksyn (zależne od mapy)
+
+Health sensor, nadajnik. Perełka nadajników, ubezpieczenie dla antagonistów. Powiedz wszystkim że masz taki na sobie i że jak cię zastrzelą to wybuchną schowane na stacji bomby, jeżeli już wydajesz się podejrzany ochronie. **PAMIĘTAJ ABY WŁĄCZYĆ GO PO ZŁĄCZENIU Z REMOTE SIGNALING DEVICE, UŻYWAJĄC KONTRAPCJI W RĘCE I NACISKAJĄC NA "OFF" ABY ZMIENIŁO SIĘ NA ON**
+
+Infared Emitter, pamiętasz te sceny z filmów szpiegowskich, jak niewidzialne lub widzialne lasery włączały jakiś alarm? Chyba więcej nie muszę mówić, abyś zrouzmiał jak bardzo dużo zastosowań to ma.
+
+Voice sensor: Ma 4 tryby ale zbytnio nie są używane. Podstawowy tryb przy użyciu zaczyna nagrywać jakąś frazę, po powtórzeniu jej drugi raz nadaje sygnał.
+
+Pułapki na myszy: Komediowe złoto, do znalezienia w tunelach technicznych lub do stworzenia z kartonu. Po uzbrojeniu i włożenia do pojemnika, próba otworzenia pojemnika aktywuje pułapkę i możliwie detonator do bomby.
+
+**Do czego użyć takiego maxcapa?**
+* Morderstwa.
+* Samoobrony.
+* Morderstwa po ucieczce do centcomm.
+* Włamywania się, dodatkowo, eksplozja zapewnia że ochrona niechętnie cię powstrzyma.
+* Wyłamywania twojego Brata Krwi z permabrigu.
+* Mówieniu "Maxcap udany" całą rundę aż wkońcu wybuchnie, nie robiąc nic.

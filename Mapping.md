@@ -11,9 +11,9 @@ UWAGA: Nie zaleca się edytować map domyślnym edytorem, który posiada Dream M
 # StrongDMM
 Pierwsze, co należy zrobić po odpaleniu StrongDMM, to otworzyć środowisko. W tym celu wybieramy `File > Open Environment`, a następnie lokalizujemy sklonowane repozytorium i wybieramy plik `.dme`. Po chwili nasz plik zostanie załadowany.
 
-## Edytowanie map
-W celu rozpoczęcia edycji mapy wybieramy `File > Open Available Map`. Naszym oczom ukaże się lista dostępnych map, wraz z ich ścieżką. 
+W celu rozpoczęcia edycji mapy należy wybrać `File > Open Available Map`. Naszym oczom ukaże się lista dostępnych map, wraz z ich ścieżką.
 
+Widok, który ukaże się po wybraniu mapy, może być odstraszający, jest to spowodowane włączonym wyświetlaniem obszarów, w celu jego wyłączenia należy przejść do `Options > Toggle Area` lub użyć kombinacji klawiszy `CTRL + 1`
 
 ### Znaczenie folderów:
 
@@ -21,5 +21,11 @@ W celu rozpoczęcia edycji mapy wybieramy `File > Open Available Map`. Naszym oc
 | ------------- | ------------- |
 | arenas | areny do eventów |
 | map_files | stacje |
-| map_files | stacje |
-| map_files | stacje |
+| RandomRooms | losowe mainty |
+| RandomRuins | losowe ruiny (kosmos, lavaland) |
+| RandomZLevels | away missions |
+| shuttles | statki, pody |
+| templates | pokoje tworzone podczas gry (np. bluespace shelter capsule, hilbert hotel) |
+
+## Interface
+

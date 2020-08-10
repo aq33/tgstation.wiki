@@ -115,3 +115,5 @@ Jako barman masz naprwdę może możliwości, kreatywność górą.
 - Nie jesteś gliną, twoja broń jest do samoobrony.
 
 - EMAG'owany znak baru dostaje dodadkową grafikę.
+
+Autor poradnika: @Anonimek

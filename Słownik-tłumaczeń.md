@@ -5,7 +5,7 @@ Strona dla tych wszystkich, którzy chcą pomóc w tłumaczeniu kodu i chcą to 
 
 |Angielski|Polski|
 |:--------|:-----|
-|Abductor||
+|Abductor||Porywacz/Ayylien/*oryginalnie*|
 |AI||
 |Assimilation||
 |Assistant|Asystent|

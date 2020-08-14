@@ -1,3 +1,9 @@
+**Minimalne wymagania: Nie zostań asystentem. Nie zostań spałowany przez sec za kucie obelg w ścianie przed brygiem.**
+
+**Optymalne wymagania: Odnów bibliotekę. Dodaj smaku do lore Aquila Station. Zrób sesję DND lub spotkanie klubu książki. Bądź tłumaczem dla Xenomorfów i innych kosmitów. Pobaw się z duchami w berka ~~i przegraj~~. Poleć w kosmos i zgiń tragiczną śmiercią. Bądź highlanderem. Napisz fanficka o kim chcesz.**
+
+**Trudność: 1/6**
+
 # Kurator 
 Zwany także Bibliotekarzem ![Bibliotekarz](https://tgstation13.org/wiki//images/7/7f/Generic_librarian.png), jest wraz z Prawnikiem, jedną z najbardziej skupionych na roleplay'u ról, choć przez większość widziany jest jako Asystent w czerwonym garniturze. Jeśli masz większe ambicje, niż łażenie po tunelach technicznych w poszukiwaniu żółtych rękawic i okradanie kwatery Kapitana, to ten poradnik jest dla ciebie.
 

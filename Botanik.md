@@ -1,3 +1,9 @@
+**Minimalne wymagania: Zaopatruj kucharza w warzywa i owoce.**
+
+**Optymalne wymagania: Eksperymentuj. Rób ciekawe rośliny i good shit.**
+
+**Trudność: 3/6**
+
 Czyli jak sprawić, żebyście się w niej potencjalnie zakochali. Pierwsza część dla kompletnie zielonych (he), druga dla tych, którzy nie są na bieżąco ze zmianami w tej działce i nie wiedzą o jej nowych możliwościach.
 :Cannabis: 
 

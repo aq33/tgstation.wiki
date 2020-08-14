@@ -1,8 +1,10 @@
+**Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny w barze.**
+
+**Optymalne wymagania: Zrób przepiękny bar.**
+
+**Trudność: 2/5**
+
 Barman to dość prosta robota, która jest przyjazna dla nowych graczy i jednocześnie służy jako wprowadzenie do chemii. Jako barman posiadasz jedno proste zobowiązanie - zaopatruj załogę w wybrany przez nich alkohol. Jeżeli dobrze grasz to będziesz jedną z nielicznych osób lubianych przez całą stację.
-
-Trudność - XX
-
-Minimalne wymagania: Rób drinki o które prosi załoga i bądź dostępny w barze.
 
 ## Miejsce pracy
 Twoim królestwem jest bar (połączony bezpośrednio z kuchnią) i twoje zaplecze. Kolejno bar z Box Station i Meta Station:

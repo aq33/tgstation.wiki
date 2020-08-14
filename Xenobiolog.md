@@ -1,3 +1,9 @@
+**Minimalne wymagania: Wiedz jak poprawie obronić się przed szlamem. Nie bądź przyczyną inwazji kosmitów. Zrób piekarnik pająkom.**
+
+**Optymalne wymagania: Wytwarzaj i rozdawaj przydatne ekstrakty. Daj borgom szlamowe baterie a Ianowi świadomość.**
+
+**Trudność: 2-4/6**
+
 Czyli dlaczego to najlepsza działka w grze.
 Insta-robustery dalej sobie zachowam dla siebie. Jak zobaczę, że ludzie podchwycą ksenobio, to się tym później podzielę. Nie będę też opisywać crossbreadów, bo tego jest za dużo najzwyczajniej. Będą to po prostu podstawy jak dobrze i efektywnie grać + co można najciekawszego zrobić dla siebie i stacji.
 

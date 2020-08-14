@@ -1,4 +1,10 @@
-Paramedyk to taki człowiek-ambulans. Gdy komuś na stacji stanie się krzywda biegnie do poszkodowanego by opatrzeć mu rany lub przewieźć do szpitala. Moim zdaniem to najlepsza rola początkowa.
+**Minimalne wymagania: Męcz załogę o sensory. Przynoś rannych do med samemu ich nie zabijając. Nie zgub się w maintach by nie musieli ratować ciebie.**
+
+**Optymalne wymagania: Bądź w stanie znaleźć ranną osobę bez względu na to gdzie jest (tak, kosmos też). Przeprowadź operację w warunkach polowych.**
+
+**Trudność: 3-4/6**
+
+Paramedyk to taki człowiek-ambulans. Gdy komuś na stacji stanie się krzywda biegnie do poszkodowanego by opatrzeć mu rany lub przewieźć do szpitala. Moim zdaniem to najlepsza rola początkowa w med.
 
 Przed przeczytaniem tego poradnika, jeśli jeszcze tego nie zrobiłeś koniecznie przeczytaj
 [[Pierwsza Pomoc oraz Mechaniki Zdrowia]]

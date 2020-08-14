@@ -1,4 +1,4 @@
-**Minimalne wymagania: Wiedz jak poprawie obronić się przed szlamem. Nie bądź przyczyną inwazji kosmitów. Zrób piekarnik pająkom.**
+**Minimalne wymagania: Wiedz jak poprawie obronić się przed szlamem. Sprawdź klatkę xenobio. Nie bądź przyczyną inwazji kosmitów. Zrób piekarnik pająkom. Jeszcze raz - sprawdź klatkę xenobio.**
 
 **Optymalne wymagania: Wytwarzaj i rozdawaj przydatne ekstrakty. Daj borgom szlamowe baterie a Ianowi świadomość.**
 

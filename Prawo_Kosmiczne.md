@@ -1,0 +1,1 @@
+Placeholder pod Prawo Kosmiczne.

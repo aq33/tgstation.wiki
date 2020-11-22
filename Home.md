@@ -22,6 +22,7 @@
 ## Development
 * [[Podstawy Gita i wprowadzania zmian]]
 ## Literatura
+* [[Prawo Kosmiczne]]
 * [[Cytaty]]
 * [[Mój stary to fanatyk maxcapów]]
 * [[Pierwszy dzień na Aquila Station 13]]

@@ -5,6 +5,8 @@
 
 # Perfect - Autobiografia
 
+https://user-images.githubusercontent.com/49169572/144332209-d826196b-e843-4565-aee8-c606a38951cd.mp4
+
     BPM: 240
     G5-E5-B4,B-E4-D5-F#5/0.19,E/0.24
     E-B-E5-G-E3/0.14,B-D-F#-E4/0.45,D,F#,A5
